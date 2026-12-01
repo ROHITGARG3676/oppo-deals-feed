@@ -1539,7 +1539,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 1,
+      "phone_stock": 0,
       "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1201) se free me `Livestream Coupon (\u20b92,800 OFF for A Series)` (-\u20b92,800) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 8.0% points apply karo (-\u20b92,880 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b928,319`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b927,234`* (-\u20b92,000 Bank + -\u20b91,085 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,319`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b928,319`* (-\u20b92,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
       "emi_options": [
@@ -2614,6 +2614,6 @@
       "F35 Series Up to \u20b92500 OFF Coupon",
       "F33 Series up to \u20b93500 OFF Coupon"
     ],
-    "last_updated": "02 Dec, 02:51 AM"
+    "last_updated": "02 Dec, 04:30 AM"
   }
 }
