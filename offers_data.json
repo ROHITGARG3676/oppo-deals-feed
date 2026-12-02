@@ -821,7 +821,7 @@
       ],
       "has_gifts": true,
       "gifts_in_stock": true,
-      "phone_stock": 0,
+      "phone_stock": 1,
       "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b95,000 OFF Coupon` (-\u20b95,000) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 1.0% points apply karo (-\u20b9660 ki bachat)\n3\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b950,439`* (-\u20b99,900 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b950,429`* (-\u20b97,920 Bank + -\u20b91,990 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b949,108`* (-\u20b97,920 Bank + -\u20b93,311 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b948,976`* (-\u20b96,600 Bank + -\u20b94,763 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b947,505`* (-\u20b96,600 Bank + -\u20b96,234 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b947,803`* (-\u20b93,300 Bank + -\u20b99,236 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/reno16-5g.P.P1110156",
       "emi_options": [
@@ -976,11 +976,14 @@
       "coupon_amt": 2500,
       "coupon_name": "HeyTap \u20b92,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b94,125 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b942,875`* (-\u20b95,499 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b941,217`* (-\u20b95,499 Bank + -\u20b91,658 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b940,116`* (-\u20b95,499 Bank + -\u20b92,759 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b938,906`* (-\u20b95,499 Bank + -\u20b93,969 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b943,179`* (-\u20b95,195 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b940,677`* (-\u20b97,697 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b94,125 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b942,875`* (-\u20b95,499 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b941,217`* (-\u20b95,499 Bank + -\u20b91,658 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b940,116`* (-\u20b95,499 Bank + -\u20b92,759 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b938,906`* (-\u20b95,499 Bank + -\u20b93,969 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b943,179`* (-\u20b95,195 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b940,677`* (-\u20b97,697 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
@@ -1134,11 +1137,14 @@
       "coupon_amt": 2500,
       "coupon_name": "HeyTap \u20b92,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,750 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b938,750`* (-\u20b94,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b937,243`* (-\u20b94,999 Bank + -\u20b91,507 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b936,242`* (-\u20b94,999 Bank + -\u20b92,508 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b935,142`* (-\u20b94,999 Bank + -\u20b93,608 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b939,026`* (-\u20b94,723 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b936,752`* (-\u20b96,997 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,750 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b938,750`* (-\u20b94,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b937,243`* (-\u20b94,999 Bank + -\u20b91,507 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b936,242`* (-\u20b94,999 Bank + -\u20b92,508 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b935,142`* (-\u20b94,999 Bank + -\u20b93,608 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b939,026`* (-\u20b94,723 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b936,752`* (-\u20b96,997 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
@@ -1213,11 +1219,14 @@
       "coupon_amt": 2500,
       "coupon_name": "HeyTap \u20b92,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,450 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,450`* (-\u20b94,599 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,063`* (-\u20b94,599 Bank + -\u20b91,387 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,142`* (-\u20b94,599 Bank + -\u20b92,308 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b932,131`* (-\u20b94,599 Bank + -\u20b93,319 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b935,704`* (-\u20b94,345 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b933,612`* (-\u20b96,437 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,450 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,450`* (-\u20b94,599 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,063`* (-\u20b94,599 Bank + -\u20b91,387 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,142`* (-\u20b94,599 Bank + -\u20b92,308 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b932,131`* (-\u20b94,599 Bank + -\u20b93,319 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b935,704`* (-\u20b94,345 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b933,612`* (-\u20b96,437 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
@@ -1292,11 +1301,14 @@
       "coupon_amt": 3500,
       "coupon_name": "Points Exchange \u20b93,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/store/events/diwalipointsforcoupons0923",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b93,080 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b933,020`* (-\u20b94,399 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,693`* (-\u20b94,399 Bank + -\u20b91,327 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,813`* (-\u20b94,399 Bank + -\u20b92,207 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b93,080 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b933,020`* (-\u20b94,399 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,693`* (-\u20b94,399 Bank + -\u20b91,327 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,813`* (-\u20b94,399 Bank + -\u20b92,207 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
       "emi_options": [
         {
@@ -1344,11 +1356,14 @@
       "coupon_amt": 3500,
       "coupon_name": "Points Exchange \u20b93,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/store/events/diwalipointsforcoupons0923",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b92,800 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,700`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b928,494`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b927,693`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b92,800 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,700`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b928,494`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b927,693`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
       "emi_options": [
         {
@@ -1396,11 +1411,14 @@
       "coupon_amt": 3500,
       "coupon_name": "Points Exchange \u20b93,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/store/events/diwalipointsforcoupons0923",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.5% points apply karo (-\u20b91,000 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b929,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.5% points apply karo (-\u20b91,000 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b929,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-5g.P.P1110131",
       "emi_options": [
         {
@@ -1448,11 +1466,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b93,010 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,690`* (-\u20b94,299 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,394`* (-\u20b94,299 Bank + -\u20b91,296 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,533`* (-\u20b94,299 Bank + -\u20b92,157 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b936,886`* (-\u20b93,103 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b935,927`* (-\u20b94,062 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b93,010 ki bachat)\n2\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,690`* (-\u20b94,299 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,394`* (-\u20b94,299 Bank + -\u20b91,296 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,533`* (-\u20b94,299 Bank + -\u20b92,157 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b936,886`* (-\u20b93,103 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b935,927`* (-\u20b94,062 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
       "emi_options": [
         {
@@ -1518,11 +1539,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b92,730 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,370`* (-\u20b93,899 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,194`* (-\u20b93,899 Bank + -\u20b91,176 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,414`* (-\u20b93,899 Bank + -\u20b91,956 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b933,455`* (-\u20b92,814 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b932,585`* (-\u20b93,684 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b92,730 ki bachat)\n2\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,370`* (-\u20b93,899 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,194`* (-\u20b93,899 Bank + -\u20b91,176 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,414`* (-\u20b93,899 Bank + -\u20b91,956 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b933,455`* (-\u20b92,814 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b932,585`* (-\u20b93,684 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
       "emi_options": [
         {
@@ -1713,7 +1737,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 1,
+      "phone_stock": 0,
       "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b927,999`* (-\u20b95,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b927,004`* (-\u20b95,000 Bank + -\u20b9995 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b926,344`* (-\u20b95,000 Bank + -\u20b91,655 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b927,999`* (-\u20b95,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
       "emi_options": [
@@ -1771,11 +1795,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 8.0% points apply karo (-\u20b92,880 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,119`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,034`* (-\u20b92,000 Bank + -\u20b91,085 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b931,119`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b931,119`* (-\u20b92,000 Bank)",
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
+      "phone_stock": 0,
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 8.0% points apply karo (-\u20b92,880 ki bachat)\n2\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,119`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,034`* (-\u20b92,000 Bank + -\u20b91,085 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b931,119`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b931,119`* (-\u20b92,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
       "emi_options": [
         {
@@ -1832,11 +1859,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 10.0% points apply karo (-\u20b93,600 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,399`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,314`* (-\u20b91,000 Bank + -\u20b91,085 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b931,399`* (-\u20b91,000 Bank)",
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 10.0% points apply karo (-\u20b93,600 ki bachat)\n2\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,399`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,314`* (-\u20b91,000 Bank + -\u20b91,085 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b931,399`* (-\u20b91,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
       "emi_options": [
         {
@@ -1884,11 +1914,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 8.0% points apply karo (-\u20b92,560 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b928,439`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b927,474`* (-\u20b91,000 Bank + -\u20b9965 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,439`* (-\u20b91,000 Bank)",
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 8.0% points apply karo (-\u20b92,560 ki bachat)\n2\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b928,439`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b927,474`* (-\u20b91,000 Bank + -\u20b9965 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,439`* (-\u20b91,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
       "emi_options": [
         {
@@ -2194,11 +2227,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b928,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b928,095`* (-\u20b91,000 Bank + -\u20b9904 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,999`* (-\u20b91,000 Bank)",
+      "recipe": "1\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b928,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b928,095`* (-\u20b91,000 Bank + -\u20b9904 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,999`* (-\u20b91,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
       "emi_options": [
         {
@@ -2246,11 +2282,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6s-5g.P.P1110123",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b926,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b926,155`* (-\u20b91,000 Bank + -\u20b9844 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b926,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b926,999`* (-\u20b91,000 Bank)",
+      "recipe": "1\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b926,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b926,155`* (-\u20b91,000 Bank + -\u20b9844 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b926,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b926,999`* (-\u20b91,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6s-5g.P.P1110123",
       "emi_options": [
         {
@@ -2307,11 +2346,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6s-5g.P.P1110123",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b923,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b923,245`* (-\u20b91,000 Bank + -\u20b9754 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b923,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b923,999`* (-\u20b91,000 Bank)",
+      "recipe": "1\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b923,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b923,245`* (-\u20b91,000 Bank + -\u20b9754 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b923,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b923,999`* (-\u20b91,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6s-5g.P.P1110123",
       "emi_options": [
         {
@@ -2411,11 +2453,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 3.0% points apply karo (-\u20b9720 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b922,555`* (-\u20b9724 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 3.0% points apply karo (-\u20b9720 ki bachat)\n2\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b922,555`* (-\u20b9724 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
       "emi_options": [
         {
@@ -2445,11 +2490,14 @@
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
+      "gifts": [
+        "OPPO SUPERVOOC 80W Power Adapter White",
+        "OPPO USB-A to USB-C VOOC Cable 8A 1M White"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b926,185`* (-\u20b9814 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO SUPERVOOC 80W Power Adapter White + OPPO USB-A to USB-C VOOC Cable 8A 1M White)!\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b926,185`* (-\u20b9814 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
       "emi_options": [
         {
@@ -2600,12 +2648,12 @@
       ]
     }
   ],
-  "last_heartbeat": 1796212577.5144744,
+  "last_heartbeat": 1796227164.5644019,
   "summary": {
     "total_deals": 42,
-    "deals_with_gifts": 6,
+    "deals_with_gifts": 22,
     "high_points_deals": 10,
     "coupons": [],
-    "last_updated": "02 Dec, 07:14 PM"
+    "last_updated": "02 Dec, 09:29 PM"
   }
 }
