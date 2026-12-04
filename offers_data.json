@@ -961,6 +961,87 @@
       ]
     },
     {
+      "model": "OPPO F35 Pro 5G",
+      "variant": "8+256GB",
+      "series": "F Series",
+      "mrp": 54999,
+      "final_price": 42875,
+      "best_net_price": 38906,
+      "best_option_name": "9M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 9M NC EMI",
+      "extra_nc_saving": 3969,
+      "saving": 16093,
+      "saving_pct": 29.3,
+      "save_pct": 7.5,
+      "coupon_amt": 2500,
+      "coupon_name": "HeyTap \u20b92,500 OFF Coupon",
+      "coupon_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
+      "gifts": [
+        "OPPO Enco Buds3 Pro Graphite Grey"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b94,125 ki bachat)\n3\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b942,875`* (-\u20b95,499 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b941,217`* (-\u20b95,499 Bank + -\u20b91,658 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b940,116`* (-\u20b95,499 Bank + -\u20b92,759 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b938,906`* (-\u20b95,499 Bank + -\u20b93,969 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b943,179`* (-\u20b95,195 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b940,677`* (-\u20b97,697 NC EMI Discount)",
+      "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 42875,
+          "bank_off": 5499,
+          "nc_off": 0,
+          "total_off": 5499
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 41217,
+          "bank_off": 5499,
+          "nc_off": 1658,
+          "total_off": 7157
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 40116,
+          "bank_off": 5499,
+          "nc_off": 2759,
+          "total_off": 8258
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 38906,
+          "bank_off": 5499,
+          "nc_off": 3969,
+          "total_off": 9468
+        },
+        {
+          "name": "12M No-Cost EMI",
+          "tenure": 12,
+          "tenure_badge": "\u26a1 12M NC EMI",
+          "net_price": 43179,
+          "bank_off": 0,
+          "nc_off": 5195,
+          "total_off": 5195
+        },
+        {
+          "name": "18M No-Cost EMI",
+          "tenure": 18,
+          "tenure_badge": "\u26a1 18M NC EMI",
+          "net_price": 40677,
+          "bank_off": 0,
+          "nc_off": 7697,
+          "total_off": 7697
+        }
+      ]
+    },
+    {
       "model": "OPPO Reno16c 5G",
       "variant": "8+128GB",
       "series": "Reno Series",
@@ -1041,100 +1122,19 @@
     },
     {
       "model": "OPPO F35 Pro 5G",
-      "variant": "8+256GB",
-      "series": "F Series",
-      "mrp": 54999,
-      "final_price": 45375,
-      "best_net_price": 41406,
-      "best_option_name": "9M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 9M NC EMI",
-      "extra_nc_saving": 3969,
-      "saving": 13593,
-      "saving_pct": 24.7,
-      "save_pct": 7.5,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
-      "gifts": [
-        "OPPO Enco Buds3 Pro Graphite Grey"
-      ],
-      "has_gifts": true,
-      "gifts_in_stock": true,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b94,125 ki bachat)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b945,375`* (-\u20b95,499 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b943,717`* (-\u20b95,499 Bank + -\u20b91,658 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b942,616`* (-\u20b95,499 Bank + -\u20b92,759 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b941,406`* (-\u20b95,499 Bank + -\u20b93,969 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b945,679`* (-\u20b95,195 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b943,177`* (-\u20b97,697 NC EMI Discount)",
-      "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 45375,
-          "bank_off": 5499,
-          "nc_off": 0,
-          "total_off": 5499
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 43717,
-          "bank_off": 5499,
-          "nc_off": 1658,
-          "total_off": 7157
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 42616,
-          "bank_off": 5499,
-          "nc_off": 2759,
-          "total_off": 8258
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 41406,
-          "bank_off": 5499,
-          "nc_off": 3969,
-          "total_off": 9468
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 45679,
-          "bank_off": 0,
-          "nc_off": 5195,
-          "total_off": 5195
-        },
-        {
-          "name": "18M No-Cost EMI",
-          "tenure": 18,
-          "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 43177,
-          "bank_off": 0,
-          "nc_off": 7697,
-          "total_off": 7697
-        }
-      ]
-    },
-    {
-      "model": "OPPO F35 Pro 5G",
       "variant": "8+128GB",
       "series": "F Series",
       "mrp": 49999,
-      "final_price": 41250,
-      "best_net_price": 37642,
+      "final_price": 38750,
+      "best_net_price": 35142,
       "best_option_name": "9M No-Cost EMI",
       "best_tenure_badge": "\u26a1 9M NC EMI",
       "extra_nc_saving": 3608,
-      "saving": 12357,
-      "saving_pct": 24.7,
+      "saving": 14857,
+      "saving_pct": 29.7,
       "save_pct": 7.5,
-      "coupon_amt": 0,
-      "coupon_name": "None",
+      "coupon_amt": 2500,
+      "coupon_name": "HeyTap \u20b92,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "gifts": [
         "OPPO Enco Buds3 Pro Graphite Grey"
@@ -1142,14 +1142,14 @@
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,750 ki bachat)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b941,250`* (-\u20b94,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b939,743`* (-\u20b94,999 Bank + -\u20b91,507 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b938,742`* (-\u20b94,999 Bank + -\u20b92,508 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b937,642`* (-\u20b94,999 Bank + -\u20b93,608 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b941,526`* (-\u20b94,723 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b939,252`* (-\u20b96,997 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,750 ki bachat)\n3\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b938,750`* (-\u20b94,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b937,243`* (-\u20b94,999 Bank + -\u20b91,507 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b936,242`* (-\u20b94,999 Bank + -\u20b92,508 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b935,142`* (-\u20b94,999 Bank + -\u20b93,608 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b939,026`* (-\u20b94,723 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b936,752`* (-\u20b96,997 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
           "name": "Full CC Swipe",
           "tenure": 0,
           "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 41250,
+          "net_price": 38750,
           "bank_off": 4999,
           "nc_off": 0,
           "total_off": 4999
@@ -1158,7 +1158,7 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 39743,
+          "net_price": 37243,
           "bank_off": 4999,
           "nc_off": 1507,
           "total_off": 6506
@@ -1167,7 +1167,7 @@
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 38742,
+          "net_price": 36242,
           "bank_off": 4999,
           "nc_off": 2508,
           "total_off": 7507
@@ -1176,7 +1176,7 @@
           "name": "9M No-Cost EMI",
           "tenure": 9,
           "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 37642,
+          "net_price": 35142,
           "bank_off": 4999,
           "nc_off": 3608,
           "total_off": 8607
@@ -1185,7 +1185,7 @@
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 41526,
+          "net_price": 39026,
           "bank_off": 0,
           "nc_off": 4723,
           "total_off": 4723
@@ -1194,82 +1194,10 @@
           "name": "18M No-Cost EMI",
           "tenure": 18,
           "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 39252,
+          "net_price": 36752,
           "bank_off": 0,
           "nc_off": 6997,
           "total_off": 6997
-        }
-      ]
-    },
-    {
-      "model": "OPPO F35 5G",
-      "variant": "8+128GB",
-      "series": "F Series",
-      "mrp": 42999,
-      "final_price": 33190,
-      "best_net_price": 31033,
-      "best_option_name": "6M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 2157,
-      "saving": 11966,
-      "saving_pct": 27.8,
-      "save_pct": 7.0,
-      "coupon_amt": 2500,
-      "coupon_name": "Livestream Coupon (F35 Series Up to \u20b92500 OFF Coupon)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
-      "gifts": [
-        "OPPO Enco Buds3 Pro Graphite Grey"
-      ],
-      "has_gifts": true,
-      "gifts_in_stock": true,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F35 Series Up to \u20b92500 OFF Coupon)` (-\u20b92,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b93,010 ki bachat)\n3\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b933,190`* (-\u20b94,299 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,894`* (-\u20b94,299 Bank + -\u20b91,296 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b931,033`* (-\u20b94,299 Bank + -\u20b92,157 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b934,386`* (-\u20b93,103 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b933,427`* (-\u20b94,062 NC EMI Discount)",
-      "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 33190,
-          "bank_off": 4299,
-          "nc_off": 0,
-          "total_off": 4299
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 31894,
-          "bank_off": 4299,
-          "nc_off": 1296,
-          "total_off": 5595
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 31033,
-          "bank_off": 4299,
-          "nc_off": 2157,
-          "total_off": 6456
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 34386,
-          "bank_off": 0,
-          "nc_off": 3103,
-          "total_off": 3103
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 33427,
-          "bank_off": 0,
-          "nc_off": 4062,
-          "total_off": 4062
         }
       ]
     },
@@ -1278,16 +1206,16 @@
       "variant": "6+128GB",
       "series": "F Series",
       "mrp": 45999,
-      "final_price": 37950,
-      "best_net_price": 34631,
+      "final_price": 35450,
+      "best_net_price": 32131,
       "best_option_name": "9M No-Cost EMI",
       "best_tenure_badge": "\u26a1 9M NC EMI",
       "extra_nc_saving": 3319,
-      "saving": 11368,
-      "saving_pct": 24.7,
+      "saving": 13868,
+      "saving_pct": 30.1,
       "save_pct": 7.5,
-      "coupon_amt": 0,
-      "coupon_name": "None",
+      "coupon_amt": 2500,
+      "coupon_name": "HeyTap \u20b92,500 OFF Coupon",
       "coupon_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "gifts": [
         "OPPO Enco Buds3 Pro Graphite Grey"
@@ -1295,14 +1223,14 @@
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,450 ki bachat)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b937,950`* (-\u20b94,599 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b936,563`* (-\u20b94,599 Bank + -\u20b91,387 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b935,642`* (-\u20b94,599 Bank + -\u20b92,308 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b934,631`* (-\u20b94,599 Bank + -\u20b93,319 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b938,204`* (-\u20b94,345 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b936,112`* (-\u20b96,437 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.5% points apply karo (-\u20b93,450 ki bachat)\n3\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,450`* (-\u20b94,599 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,063`* (-\u20b94,599 Bank + -\u20b91,387 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,142`* (-\u20b94,599 Bank + -\u20b92,308 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b932,131`* (-\u20b94,599 Bank + -\u20b93,319 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b935,704`* (-\u20b94,345 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b933,612`* (-\u20b96,437 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
           "name": "Full CC Swipe",
           "tenure": 0,
           "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 37950,
+          "net_price": 35450,
           "bank_off": 4599,
           "nc_off": 0,
           "total_off": 4599
@@ -1311,7 +1239,7 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 36563,
+          "net_price": 34063,
           "bank_off": 4599,
           "nc_off": 1387,
           "total_off": 5986
@@ -1320,7 +1248,7 @@
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 35642,
+          "net_price": 33142,
           "bank_off": 4599,
           "nc_off": 2308,
           "total_off": 6907
@@ -1329,7 +1257,7 @@
           "name": "9M No-Cost EMI",
           "tenure": 9,
           "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 34631,
+          "net_price": 32131,
           "bank_off": 4599,
           "nc_off": 3319,
           "total_off": 7918
@@ -1338,7 +1266,7 @@
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 38204,
+          "net_price": 35704,
           "bank_off": 0,
           "nc_off": 4345,
           "total_off": 4345
@@ -1347,82 +1275,10 @@
           "name": "18M No-Cost EMI",
           "tenure": 18,
           "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 36112,
+          "net_price": 33612,
           "bank_off": 0,
           "nc_off": 6437,
           "total_off": 6437
-        }
-      ]
-    },
-    {
-      "model": "OPPO F35 5G",
-      "variant": "6+128GB",
-      "series": "F Series",
-      "mrp": 38999,
-      "final_price": 29870,
-      "best_net_price": 27914,
-      "best_option_name": "6M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 1956,
-      "saving": 11085,
-      "saving_pct": 28.4,
-      "save_pct": 7.0,
-      "coupon_amt": 2500,
-      "coupon_name": "Livestream Coupon (F35 Series Up to \u20b92500 OFF Coupon)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
-      "gifts": [
-        "OPPO Enco Buds3 Pro Graphite Grey"
-      ],
-      "has_gifts": true,
-      "gifts_in_stock": true,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F35 Series Up to \u20b92500 OFF Coupon)` (-\u20b92,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b92,730 ki bachat)\n3\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,870`* (-\u20b93,899 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b928,694`* (-\u20b93,899 Bank + -\u20b91,176 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b927,914`* (-\u20b93,899 Bank + -\u20b91,956 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b930,955`* (-\u20b92,814 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b930,085`* (-\u20b93,684 NC EMI Discount)",
-      "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 29870,
-          "bank_off": 3899,
-          "nc_off": 0,
-          "total_off": 3899
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 28694,
-          "bank_off": 3899,
-          "nc_off": 1176,
-          "total_off": 5075
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 27914,
-          "bank_off": 3899,
-          "nc_off": 1956,
-          "total_off": 5855
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 30955,
-          "bank_off": 0,
-          "nc_off": 2814,
-          "total_off": 2814
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 30085,
-          "bank_off": 0,
-          "nc_off": 3684,
-          "total_off": 3684
         }
       ]
     },
@@ -1440,15 +1296,15 @@
       "saving_pct": 23.0,
       "save_pct": 0.0,
       "coupon_amt": 3500,
-      "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
+      "coupon_name": "Points Exchange \u20b93,500 OFF Coupon",
+      "coupon_url": "https://www.oppo.com/in/store/events/diwalipointsforcoupons0923",
       "gifts": [
         "OPPO Enco Buds3 Pro Graphite Grey"
       ],
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b936,100`* (-\u20b94,399 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,773`* (-\u20b94,399 Bank + -\u20b91,327 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,893`* (-\u20b94,399 Bank + -\u20b92,207 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b936,100`* (-\u20b94,399 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,773`* (-\u20b94,399 Bank + -\u20b91,327 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,893`* (-\u20b94,399 Bank + -\u20b92,207 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
       "emi_options": [
         {
@@ -1494,15 +1350,15 @@
       "saving_pct": 23.8,
       "save_pct": 0.0,
       "coupon_amt": 3500,
-      "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
+      "coupon_name": "Points Exchange \u20b93,500 OFF Coupon",
+      "coupon_url": "https://www.oppo.com/in/store/events/diwalipointsforcoupons0923",
       "gifts": [
         "OPPO Enco Buds3 Pro Graphite Grey"
       ],
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-5g.P.P1110131",
       "emi_options": [
         {
@@ -1548,15 +1404,15 @@
       "saving_pct": 23.8,
       "save_pct": 0.0,
       "coupon_amt": 3500,
-      "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
+      "coupon_name": "Points Exchange \u20b93,500 OFF Coupon",
+      "coupon_url": "https://www.oppo.com/in/store/events/diwalipointsforcoupons0923",
       "gifts": [
         "OPPO Enco Buds3 Pro Graphite Grey"
       ],
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
       "emi_options": [
         {
@@ -1585,6 +1441,150 @@
           "bank_off": 3999,
           "nc_off": 2007,
           "total_off": 6006
+        }
+      ]
+    },
+    {
+      "model": "OPPO F35 5G",
+      "variant": "8+128GB",
+      "series": "F Series",
+      "mrp": 42999,
+      "final_price": 35690,
+      "best_net_price": 33533,
+      "best_option_name": "6M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 6M NC EMI",
+      "extra_nc_saving": 2157,
+      "saving": 9466,
+      "saving_pct": 22.0,
+      "save_pct": 7.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
+      "gifts": [
+        "OPPO Enco Buds3 Pro Graphite Grey"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b93,010 ki bachat)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,690`* (-\u20b94,299 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,394`* (-\u20b94,299 Bank + -\u20b91,296 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,533`* (-\u20b94,299 Bank + -\u20b92,157 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b936,886`* (-\u20b93,103 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b935,927`* (-\u20b94,062 NC EMI Discount)",
+      "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 35690,
+          "bank_off": 4299,
+          "nc_off": 0,
+          "total_off": 4299
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 34394,
+          "bank_off": 4299,
+          "nc_off": 1296,
+          "total_off": 5595
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 33533,
+          "bank_off": 4299,
+          "nc_off": 2157,
+          "total_off": 6456
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 36886,
+          "bank_off": 0,
+          "nc_off": 3103,
+          "total_off": 3103
+        },
+        {
+          "name": "12M No-Cost EMI",
+          "tenure": 12,
+          "tenure_badge": "\u26a1 12M NC EMI",
+          "net_price": 35927,
+          "bank_off": 0,
+          "nc_off": 4062,
+          "total_off": 4062
+        }
+      ]
+    },
+    {
+      "model": "OPPO F35 5G",
+      "variant": "6+128GB",
+      "series": "F Series",
+      "mrp": 38999,
+      "final_price": 32370,
+      "best_net_price": 30414,
+      "best_option_name": "6M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 6M NC EMI",
+      "extra_nc_saving": 1956,
+      "saving": 8585,
+      "saving_pct": 22.0,
+      "save_pct": 7.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
+      "gifts": [
+        "OPPO Enco Buds3 Pro Graphite Grey"
+      ],
+      "has_gifts": true,
+      "gifts_in_stock": true,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b92,730 ki bachat)\n2\ufe0f\u20e3 *Free Gift:* Cart me `OPPO Enco Buds3 Pro Graphite Grey` free gift auto-add hoga\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,370`* (-\u20b93,899 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,194`* (-\u20b93,899 Bank + -\u20b91,176 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,414`* (-\u20b93,899 Bank + -\u20b91,956 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b933,455`* (-\u20b92,814 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b932,585`* (-\u20b93,684 NC EMI Discount)",
+      "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 32370,
+          "bank_off": 3899,
+          "nc_off": 0,
+          "total_off": 3899
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 31194,
+          "bank_off": 3899,
+          "nc_off": 1176,
+          "total_off": 5075
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 30414,
+          "bank_off": 3899,
+          "nc_off": 1956,
+          "total_off": 5855
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 33455,
+          "bank_off": 0,
+          "nc_off": 2814,
+          "total_off": 2814
+        },
+        {
+          "name": "12M No-Cost EMI",
+          "tenure": 12,
+          "tenure_badge": "\u26a1 12M NC EMI",
+          "net_price": 32585,
+          "bank_off": 0,
+          "nc_off": 3684,
+          "total_off": 3684
         }
       ]
     },
@@ -2616,7 +2616,7 @@
       ]
     }
   ],
-  "last_heartbeat": 1796399208.481256,
+  "last_heartbeat": 1796409335.2067482,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 14,
@@ -2625,10 +2625,8 @@
       "Power Bank \u20b9100 OFF Coupon",
       "Up to \u20b9600 OFF Coupon for Audio",
       "\u20b9600 OFF Coupon for Enco Air5",
-      "Up to \u20b9200 OFF Coupon for Accessories",
-      "F33 Series up to \u20b93500 OFF Coupon",
-      "F35 Series Up to \u20b92500 OFF Coupon"
+      "Up to \u20b9200 OFF Coupon for Accessories"
     ],
-    "last_updated": "04 Dec, 11:09 PM"
+    "last_updated": "05 Dec, 12:05 AM"
   }
 }
