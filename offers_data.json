@@ -1119,58 +1119,6 @@
       ]
     },
     {
-      "model": "OPPO F33 Pro 5G Misty Forest",
-      "variant": "8+256GB",
-      "series": "F Series",
-      "mrp": 43999,
-      "final_price": 33020,
-      "best_net_price": 30813,
-      "best_option_name": "6M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 2207,
-      "saving": 13186,
-      "saving_pct": 30.0,
-      "save_pct": 7.0,
-      "coupon_amt": 3500,
-      "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b93,080 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b933,020`* (-\u20b94,399 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,693`* (-\u20b94,399 Bank + -\u20b91,327 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,813`* (-\u20b94,399 Bank + -\u20b92,207 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 33020,
-          "bank_off": 4399,
-          "nc_off": 0,
-          "total_off": 4399
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 31693,
-          "bank_off": 4399,
-          "nc_off": 1327,
-          "total_off": 5726
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 30813,
-          "bank_off": 4399,
-          "nc_off": 2207,
-          "total_off": 6606
-        }
-      ]
-    },
-    {
       "model": "OPPO F35 Pro 5G",
       "variant": "8+128GB",
       "series": "F Series",
@@ -1246,58 +1194,6 @@
           "bank_off": 0,
           "nc_off": 6997,
           "total_off": 6997
-        }
-      ]
-    },
-    {
-      "model": "OPPO F33 Pro 5G Misty Forest",
-      "variant": "8+128GB",
-      "series": "F Series",
-      "mrp": 39999,
-      "final_price": 29700,
-      "best_net_price": 27693,
-      "best_option_name": "6M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 2007,
-      "saving": 12306,
-      "saving_pct": 30.8,
-      "save_pct": 7.0,
-      "coupon_amt": 3500,
-      "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 7.0% points apply karo (-\u20b92,800 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,700`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b928,494`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b927,693`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 29700,
-          "bank_off": 3999,
-          "nc_off": 0,
-          "total_off": 3999
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 28494,
-          "bank_off": 3999,
-          "nc_off": 1206,
-          "total_off": 5205
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 27693,
-          "bank_off": 3999,
-          "nc_off": 2007,
-          "total_off": 6006
         }
       ]
     },
@@ -1521,18 +1417,18 @@
       ]
     },
     {
-      "model": "OPPO F33 5G Pearl White",
+      "model": "OPPO F33 Pro 5G Misty Forest",
       "variant": "8+256GB",
       "series": "F Series",
-      "mrp": 39999,
-      "final_price": 31500,
-      "best_net_price": 29493,
+      "mrp": 43999,
+      "final_price": 36100,
+      "best_net_price": 33893,
       "best_option_name": "6M No-Cost EMI",
       "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 2007,
-      "saving": 10506,
-      "saving_pct": 26.3,
-      "save_pct": 2.5,
+      "extra_nc_saving": 2207,
+      "saving": 10106,
+      "saving_pct": 23.0,
+      "save_pct": 0.0,
       "coupon_amt": 3500,
       "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
       "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
@@ -1540,14 +1436,66 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.5% points apply karo (-\u20b91,000 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b929,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b936,100`* (-\u20b94,399 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,773`* (-\u20b94,399 Bank + -\u20b91,327 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b933,893`* (-\u20b94,399 Bank + -\u20b92,207 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 36100,
+          "bank_off": 4399,
+          "nc_off": 0,
+          "total_off": 4399
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 34773,
+          "bank_off": 4399,
+          "nc_off": 1327,
+          "total_off": 5726
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 33893,
+          "bank_off": 4399,
+          "nc_off": 2207,
+          "total_off": 6606
+        }
+      ]
+    },
+    {
+      "model": "OPPO F33 5G Pearl White",
+      "variant": "8+256GB",
+      "series": "F Series",
+      "mrp": 39999,
+      "final_price": 32500,
+      "best_net_price": 30493,
+      "best_option_name": "6M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 6M NC EMI",
+      "extra_nc_saving": 2007,
+      "saving": 9506,
+      "saving_pct": 23.8,
+      "save_pct": 0.0,
+      "coupon_amt": 3500,
+      "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
+      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-5g.P.P1110131",
       "emi_options": [
         {
           "name": "Full CC Swipe",
           "tenure": 0,
           "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 31500,
+          "net_price": 32500,
           "bank_off": 3999,
           "nc_off": 0,
           "total_off": 3999
@@ -1556,7 +1504,7 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 30294,
+          "net_price": 31294,
           "bank_off": 3999,
           "nc_off": 1206,
           "total_off": 5205
@@ -1565,7 +1513,7 @@
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 29493,
+          "net_price": 30493,
           "bank_off": 3999,
           "nc_off": 2007,
           "total_off": 6006
@@ -1573,63 +1521,54 @@
       ]
     },
     {
-      "model": "OPPO A6 Pro 5G",
-      "variant": "8+256GB",
-      "series": "A Series",
-      "mrp": 35999,
-      "final_price": 31119,
-      "best_net_price": 30034,
-      "best_option_name": "3M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 1085,
-      "saving": 5965,
-      "saving_pct": 16.6,
-      "save_pct": 8.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
+      "model": "OPPO F33 Pro 5G Misty Forest",
+      "variant": "8+128GB",
+      "series": "F Series",
+      "mrp": 39999,
+      "final_price": 32500,
+      "best_net_price": 30493,
+      "best_option_name": "6M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 6M NC EMI",
+      "extra_nc_saving": 2007,
+      "saving": 9506,
+      "saving_pct": 23.8,
+      "save_pct": 0.0,
+      "coupon_amt": 3500,
+      "coupon_name": "Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)",
+      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1203",
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 0,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 8.0% points apply karo (-\u20b92,880 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,119`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,034`* (-\u20b92,000 Bank + -\u20b91,085 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b931,119`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b931,119`* (-\u20b92,000 Bank)",
-      "product_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1203) se free me `Livestream Coupon (F33 Series up to \u20b93500 OFF Coupon)` (-\u20b93,500) claim karo (0 Points)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
       "emi_options": [
         {
           "name": "Full CC Swipe",
           "tenure": 0,
           "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 31119,
-          "bank_off": 2000,
+          "net_price": 32500,
+          "bank_off": 3999,
           "nc_off": 0,
-          "total_off": 2000
+          "total_off": 3999
         },
         {
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 30034,
-          "bank_off": 2000,
-          "nc_off": 1085,
-          "total_off": 3085
+          "net_price": 31294,
+          "bank_off": 3999,
+          "nc_off": 1206,
+          "total_off": 5205
         },
         {
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 31119,
-          "bank_off": 2000,
-          "nc_off": 0,
-          "total_off": 2000
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 31119,
-          "bank_off": 2000,
-          "nc_off": 0,
-          "total_off": 2000
+          "net_price": 30493,
+          "bank_off": 3999,
+          "nc_off": 2007,
+          "total_off": 6006
         }
       ]
     },
@@ -1813,6 +1752,67 @@
           "bank_off": 3000,
           "nc_off": 0,
           "total_off": 3000
+        }
+      ]
+    },
+    {
+      "model": "OPPO A6 Pro 5G Cappuccino Brown",
+      "variant": "8+256GB",
+      "series": "A Series",
+      "mrp": 58999,
+      "final_price": 56999,
+      "best_net_price": 55220,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 1779,
+      "saving": 3779,
+      "saving_pct": 6.4,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b956,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b955,220`* (-\u20b92,000 Bank + -\u20b91,779 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b956,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b956,999`* (-\u20b92,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 56999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 55220,
+          "bank_off": 2000,
+          "nc_off": 1779,
+          "total_off": 3779
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 56999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 56999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
         }
       ]
     },
@@ -2604,7 +2604,7 @@
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 6,
-    "high_points_deals": 8,
+    "high_points_deals": 5,
     "coupons": [
       "Power Bank \u20b9100 OFF Coupon",
       "Up to \u20b9600 OFF Coupon for Audio",
@@ -2613,6 +2613,6 @@
       "F33 Series up to \u20b93500 OFF Coupon",
       "F35 Series Up to \u20b92500 OFF Coupon"
     ],
-    "last_updated": "04 Dec, 06:54 AM"
+    "last_updated": "04 Dec, 08:41 AM"
   }
 }
