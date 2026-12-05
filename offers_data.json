@@ -2000,7 +2000,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 1,
+      "phone_stock": 0,
       "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b956,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b955,220`* (-\u20b92,000 Bank + -\u20b91,779 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b956,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b956,999`* (-\u20b92,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/a6-pro-5g.P.P1110118",
       "emi_options": [
@@ -2688,7 +2688,7 @@
       ]
     }
   ],
-  "last_heartbeat": 1796485921.941609,
+  "last_heartbeat": 1796494122.185281,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 14,
@@ -2699,6 +2699,6 @@
       "\u20b9600 OFF Coupon for Enco Air5",
       "Up to \u20b9200 OFF Coupon for Accessories"
     ],
-    "last_updated": "05 Dec, 10:54 PM"
+    "last_updated": "05 Dec, 11:38 PM"
   }
 }
