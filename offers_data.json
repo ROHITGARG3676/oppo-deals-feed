@@ -2493,40 +2493,6 @@
       ]
     },
     {
-      "model": "OPPO A6x 5G Ice Blue",
-      "variant": "6+128GB",
-      "series": "A Series",
-      "mrp": 26999,
-      "final_price": 26189,
-      "best_net_price": 25375,
-      "best_option_name": "3M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 814,
-      "saving": 1624,
-      "saving_pct": 6.0,
-      "save_pct": 3.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 3.0% points apply karo (-\u20b9810 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b925,375`* (-\u20b9814 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "emi_options": [
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 25375,
-          "bank_off": 0,
-          "nc_off": 814,
-          "total_off": 814
-        }
-      ]
-    },
-    {
       "model": "OPPO K14x 5G Icy Blue",
       "variant": "4+64GB",
       "series": "K Series",
@@ -2571,17 +2537,17 @@
     },
     {
       "model": "OPPO A6x 5G Ice Blue",
-      "variant": "4+128GB",
+      "variant": "6+128GB",
       "series": "A Series",
-      "mrp": 23999,
-      "final_price": 23279,
-      "best_net_price": 22555,
+      "mrp": 26999,
+      "final_price": 26999,
+      "best_net_price": 26185,
       "best_option_name": "3M No-Cost EMI",
       "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 724,
-      "saving": 1444,
-      "saving_pct": 6.0,
-      "save_pct": 3.0,
+      "extra_nc_saving": 814,
+      "saving": 814,
+      "saving_pct": 3.0,
+      "save_pct": 0.0,
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
@@ -2589,14 +2555,48 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 3.0% points apply karo (-\u20b9720 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b922,555`* (-\u20b9724 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b926,185`* (-\u20b9814 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
       "emi_options": [
         {
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 22555,
+          "net_price": 26185,
+          "bank_off": 0,
+          "nc_off": 814,
+          "total_off": 814
+        }
+      ]
+    },
+    {
+      "model": "OPPO A6x 5G Ice Blue",
+      "variant": "4+128GB",
+      "series": "A Series",
+      "mrp": 23999,
+      "final_price": 23999,
+      "best_net_price": 23275,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 724,
+      "saving": 724,
+      "saving_pct": 3.0,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b923,275`* (-\u20b9724 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "emi_options": [
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 23275,
           "bank_off": 0,
           "nc_off": 724,
           "total_off": 724
@@ -2672,12 +2672,12 @@
       ]
     }
   ],
-  "last_heartbeat": 1796629025.4495566,
+  "last_heartbeat": 1796639151.4923368,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 8,
     "high_points_deals": 0,
     "coupons": [],
-    "last_updated": "07 Dec, 02:39 PM"
+    "last_updated": "07 Dec, 03:55 PM"
   }
 }
