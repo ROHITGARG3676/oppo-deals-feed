@@ -1923,7 +1923,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 0,
+      "phone_stock": 1,
       "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,999`* (-\u20b93,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b929,004`* (-\u20b93,000 Bank + -\u20b9995 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,344`* (-\u20b93,000 Bank + -\u20b91,655 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b929,999`* (-\u20b93,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
       "emi_options": [
@@ -2678,6 +2678,6 @@
     "deals_with_gifts": 6,
     "high_points_deals": 0,
     "coupons": [],
-    "last_updated": "07 Dec, 10:28 AM"
+    "last_updated": "07 Dec, 11:33 AM"
   }
 }
