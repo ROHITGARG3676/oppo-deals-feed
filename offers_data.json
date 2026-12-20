@@ -2301,7 +2301,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 0,
+      "phone_stock": 1,
       "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b925,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b925,999`* (-\u20b92,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
       "emi_options": [
@@ -2661,7 +2661,7 @@
       ]
     }
   ],
-  "last_heartbeat": 1797779813.055837,
+  "last_heartbeat": 1797794543.8558893,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 4,
@@ -2673,6 +2673,6 @@
       "Up to \u20b9600 OFF Coupon for Audio",
       "Power Bank \u20b9100 OFF Coupon"
     ],
-    "last_updated": "20 Dec, 08:46 PM"
+    "last_updated": "21 Dec, 12:52 AM"
   }
 }
