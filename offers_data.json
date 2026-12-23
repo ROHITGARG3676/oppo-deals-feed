@@ -2659,12 +2659,14 @@
       ]
     }
   ],
-  "last_heartbeat": 1798044944.8747356,
+  "last_heartbeat": 1798062128.490398,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 3,
     "high_points_deals": 0,
-    "coupons": [],
-    "last_updated": "23 Dec, 10:25 PM"
+    "coupons": [
+      "Up to\u20b96,625 OFF Coupon"
+    ],
+    "last_updated": "24 Dec, 03:12 AM"
   }
 }
