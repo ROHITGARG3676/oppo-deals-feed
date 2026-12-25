@@ -891,14 +891,14 @@
       "variant": "8+256GB",
       "series": "Reno Series",
       "mrp": 57999,
-      "final_price": 46039,
-      "best_net_price": 39083,
-      "best_option_name": "18M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 18M NC EMI",
-      "extra_nc_saving": 6956,
-      "saving": 18916,
-      "saving_pct": 32.6,
-      "save_pct": 0.0,
+      "final_price": 44299,
+      "best_net_price": 39981,
+      "best_option_name": "12M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 12M NC EMI",
+      "extra_nc_saving": 4318,
+      "saving": 18018,
+      "saving_pct": 31.1,
+      "save_pct": 3.0,
       "coupon_amt": 5000,
       "coupon_name": "Livestream Coupon (Reno Series up to \u20b95000 off)",
       "coupon_url": "https://www.oppo.com/in/store/events/livestream_1224",
@@ -906,14 +906,14 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1224) se free me `Livestream Coupon (Reno Series up to \u20b95000 off)` (-\u20b95,000) claim karo (0 Points)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b946,039`* (-\u20b96,960 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b944,290`* (-\u20b96,960 Bank + -\u20b91,749 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b943,130`* (-\u20b96,960 Bank + -\u20b92,909 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b941,854`* (-\u20b96,960 Bank + -\u20b94,185 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b941,721`* (-\u20b95,800 Bank + -\u20b95,478 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b939,083`* (-\u20b95,800 Bank + -\u20b98,116 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1224) se free me `Livestream Coupon (Reno Series up to \u20b95000 off)` (-\u20b95,000) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 3.0% points apply karo (-\u20b91,740 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b944,299`* (-\u20b96,960 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b942,550`* (-\u20b96,960 Bank + -\u20b91,749 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b941,390`* (-\u20b96,960 Bank + -\u20b92,909 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b940,114`* (-\u20b96,960 Bank + -\u20b94,185 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b939,981`* (-\u20b95,800 Bank + -\u20b95,478 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b943,143`* (-\u20b98,116 NC EMI Discount)",
       "product_url": "https://www.oppo.com/in/product/reno16c-5g.P.P1110157",
       "emi_options": [
         {
           "name": "Full CC Swipe",
           "tenure": 0,
           "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 46039,
+          "net_price": 44299,
           "bank_off": 6960,
           "nc_off": 0,
           "total_off": 6960
@@ -922,7 +922,7 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 44290,
+          "net_price": 42550,
           "bank_off": 6960,
           "nc_off": 1749,
           "total_off": 8709
@@ -931,7 +931,7 @@
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 43130,
+          "net_price": 41390,
           "bank_off": 6960,
           "nc_off": 2909,
           "total_off": 9869
@@ -940,7 +940,7 @@
           "name": "9M No-Cost EMI",
           "tenure": 9,
           "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 41854,
+          "net_price": 40114,
           "bank_off": 6960,
           "nc_off": 4185,
           "total_off": 11145
@@ -949,7 +949,7 @@
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 41721,
+          "net_price": 39981,
           "bank_off": 5800,
           "nc_off": 5478,
           "total_off": 11278
@@ -958,10 +958,10 @@
           "name": "18M No-Cost EMI",
           "tenure": 18,
           "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 39083,
-          "bank_off": 5800,
+          "net_price": 43143,
+          "bank_off": 0,
           "nc_off": 8116,
-          "total_off": 13916
+          "total_off": 8116
         }
       ]
     },
@@ -1300,7 +1300,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 0,
+      "phone_stock": 1,
       "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-5g.P.P1110131",
       "emi_options": [
@@ -1334,7 +1334,7 @@
       ]
     },
     {
-      "model": "OPPO F33 Pro 5G Passion Red",
+      "model": "OPPO F33 Pro 5G Misty Forest",
       "variant": "8+128GB",
       "series": "F Series",
       "mrp": 39999,
@@ -1352,7 +1352,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 0,
+      "phone_stock": 1,
       "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b93,500 OFF Coupon` (-\u20b93,500) collect karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b932,500`* (-\u20b93,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b931,294`* (-\u20b93,999 Bank + -\u20b91,206 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,493`* (-\u20b93,999 Bank + -\u20b92,007 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f33-pro-5g.P.P1110130",
       "emi_options": [
@@ -2643,7 +2643,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 1,
+      "phone_stock": 0,
       "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,999`* \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/k14-5g.P.P1110128",
       "emi_options": [
@@ -2659,7 +2659,7 @@
       ]
     }
   ],
-  "last_heartbeat": 1798160032.3493102,
+  "last_heartbeat": 1798182525.808703,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 4,
@@ -2674,6 +2674,6 @@
       "Up to \u20b9600 OFF Coupon for Audio",
       "Up to\u20b96,625 OFF Coupon"
     ],
-    "last_updated": "25 Dec, 06:23 AM"
+    "last_updated": "25 Dec, 12:38 PM"
   }
 }
