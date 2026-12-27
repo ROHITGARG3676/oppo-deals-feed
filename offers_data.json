@@ -2673,7 +2673,7 @@
       "gifts": [],
       "has_gifts": false,
       "gifts_in_stock": false,
-      "phone_stock": 1,
+      "phone_stock": 0,
       "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,999`* \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/k14-5g.P.P1110128",
       "emi_options": [
@@ -2689,7 +2689,7 @@
       ]
     }
   ],
-  "last_heartbeat": 1798389500.9827867,
+  "last_heartbeat": 1798405178.392875,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 10,
@@ -2701,9 +2701,8 @@
       "\u20b92000 OFF Coupon for Enco X4",
       "Up to \u20b9200 OFF Coupon for Accessories",
       "\u20b9600 OFF Coupon for Enco Air5",
-      "Up to \u20b9600 OFF Coupon for Audio",
-      "Up to\u20b96,625 OFF Coupon"
+      "Up to \u20b9600 OFF Coupon for Audio"
     ],
-    "last_updated": "27 Dec, 10:08 PM"
+    "last_updated": "28 Dec, 02:29 AM"
   }
 }
