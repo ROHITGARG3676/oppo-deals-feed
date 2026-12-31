@@ -94,12 +94,12 @@
       "series": "A Series",
       "mrp": 199999,
       "final_price": 156000,
-      "best_net_price": 147109,
-      "best_option_name": "12M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 12M NC EMI",
-      "extra_nc_saving": 8891,
-      "saving": 52890,
-      "saving_pct": 26.4,
+      "best_net_price": 156000,
+      "best_option_name": "Full CC Swipe",
+      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+      "extra_nc_saving": 0,
+      "saving": 43999,
+      "saving_pct": 22.0,
       "save_pct": 2.0,
       "coupon_amt": 10000,
       "coupon_name": "Points Exchange \u20b910,000 OFF Coupon",
@@ -111,7 +111,7 @@
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b910,000 OFF Coupon` (-\u20b910,000) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.0% points apply karo (-\u20b94,000 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO Find X10 Pro Max Hasselblad Teleconverter Kit Compatible with Find X10 Pro Max (Luna White) + OPPO Enco X4 Aurora Violet)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b9156,000`* (-\u20b929,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b9155,970`* (-\u20b923,999 Bank + -\u20b96,030 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b9151,967`* (-\u20b923,999 Bank + -\u20b910,033 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b9151,568`* (-\u20b919,999 Bank + -\u20b914,432 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b9147,109`* (-\u20b919,999 Bank + -\u20b918,891 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b9148,012`* (-\u20b99,999 Bank + -\u20b927,988 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option G (24M No-Cost EMI):* *`\u20b9148,676`* (-\u20b937,323 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b910,000 OFF Coupon` (-\u20b910,000) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.0% points apply karo (-\u20b94,000 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO Find X10 Pro Max Hasselblad Teleconverter Kit Compatible with Find X10 Pro Max (Luna White) + OPPO Enco X4 Aurora Violet)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b9156,000`* (-\u20b929,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b9162,000`* (-\u20b923,999 Bank)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b9162,000`* (-\u20b923,999 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b9166,000`* (-\u20b919,999 Bank)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b9166,000`* (-\u20b919,999 Bank)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b9176,000`* (-\u20b99,999 Bank)",
       "product_url": "https://www.oppo.com/in/product/find-x10-pro-max.P.P1110186",
       "emi_options": [
         {
@@ -127,55 +127,46 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 155970,
+          "net_price": 162000,
           "bank_off": 23999,
-          "nc_off": 6030,
-          "total_off": 30029
+          "nc_off": 0,
+          "total_off": 23999
         },
         {
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 151967,
+          "net_price": 162000,
           "bank_off": 23999,
-          "nc_off": 10033,
-          "total_off": 34032
+          "nc_off": 0,
+          "total_off": 23999
         },
         {
           "name": "9M No-Cost EMI",
           "tenure": 9,
           "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 151568,
+          "net_price": 166000,
           "bank_off": 19999,
-          "nc_off": 14432,
-          "total_off": 34431
+          "nc_off": 0,
+          "total_off": 19999
         },
         {
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 147109,
+          "net_price": 166000,
           "bank_off": 19999,
-          "nc_off": 18891,
-          "total_off": 38890
+          "nc_off": 0,
+          "total_off": 19999
         },
         {
           "name": "18M No-Cost EMI",
           "tenure": 18,
           "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 148012,
+          "net_price": 176000,
           "bank_off": 9999,
-          "nc_off": 27988,
-          "total_off": 37987
-        },
-        {
-          "name": "24M No-Cost EMI",
-          "tenure": 24,
-          "tenure_badge": "\u26a1 24M NC EMI",
-          "net_price": 148676,
-          "bank_off": 0,
-          "nc_off": 37323,
-          "total_off": 37323
+          "nc_off": 0,
+          "total_off": 9999
         }
       ]
     },
@@ -185,12 +176,12 @@
       "series": "Find Series",
       "mrp": 169999,
       "final_price": 131100,
-      "best_net_price": 123542,
-      "best_option_name": "12M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 12M NC EMI",
-      "extra_nc_saving": 7558,
-      "saving": 46457,
-      "saving_pct": 27.3,
+      "best_net_price": 131100,
+      "best_option_name": "Full CC Swipe",
+      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+      "extra_nc_saving": 0,
+      "saving": 38899,
+      "saving_pct": 22.9,
       "save_pct": 2.0,
       "coupon_amt": 10000,
       "coupon_name": "Points Exchange \u20b910,000 OFF Coupon",
@@ -202,7 +193,7 @@
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b910,000 OFF Coupon` (-\u20b910,000) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.0% points apply karo (-\u20b93,400 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO Find X10 Hasselblad Teleconverter Kit Compatible with Find  X10 + OPPO Enco X4 Aurora Violet)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b9131,100`* (-\u20b925,499 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b9131,075`* (-\u20b920,399 Bank + -\u20b95,125 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b9127,672`* (-\u20b920,399 Bank + -\u20b98,528 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b9127,333`* (-\u20b916,999 Bank + -\u20b912,267 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b9123,542`* (-\u20b916,999 Bank + -\u20b916,058 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b9124,310`* (-\u20b98,499 Bank + -\u20b923,790 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option G (24M No-Cost EMI):* *`\u20b9124,875`* (-\u20b931,724 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b910,000 OFF Coupon` (-\u20b910,000) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.0% points apply karo (-\u20b93,400 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO Find X10 Hasselblad Teleconverter Kit Compatible with Find  X10 + OPPO Enco X4 Aurora Violet)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b9131,100`* (-\u20b925,499 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b9136,200`* (-\u20b920,399 Bank)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b9136,200`* (-\u20b920,399 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b9139,600`* (-\u20b916,999 Bank)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b9139,600`* (-\u20b916,999 Bank)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b9148,100`* (-\u20b98,499 Bank)",
       "product_url": "https://www.oppo.com/in/product/find-x10.P.P1110185",
       "emi_options": [
         {
@@ -218,55 +209,46 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 131075,
+          "net_price": 136200,
           "bank_off": 20399,
-          "nc_off": 5125,
-          "total_off": 25524
+          "nc_off": 0,
+          "total_off": 20399
         },
         {
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 127672,
+          "net_price": 136200,
           "bank_off": 20399,
-          "nc_off": 8528,
-          "total_off": 28927
+          "nc_off": 0,
+          "total_off": 20399
         },
         {
           "name": "9M No-Cost EMI",
           "tenure": 9,
           "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 127333,
+          "net_price": 139600,
           "bank_off": 16999,
-          "nc_off": 12267,
-          "total_off": 29266
+          "nc_off": 0,
+          "total_off": 16999
         },
         {
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 123542,
+          "net_price": 139600,
           "bank_off": 16999,
-          "nc_off": 16058,
-          "total_off": 33057
+          "nc_off": 0,
+          "total_off": 16999
         },
         {
           "name": "18M No-Cost EMI",
           "tenure": 18,
           "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 124310,
+          "net_price": 148100,
           "bank_off": 8499,
-          "nc_off": 23790,
-          "total_off": 32289
-        },
-        {
-          "name": "24M No-Cost EMI",
-          "tenure": 24,
-          "tenure_badge": "\u26a1 24M NC EMI",
-          "net_price": 124875,
-          "bank_off": 0,
-          "nc_off": 31724,
-          "total_off": 31724
+          "nc_off": 0,
+          "total_off": 8499
         }
       ]
     },
@@ -276,12 +258,12 @@
       "series": "Find Series",
       "mrp": 139999,
       "final_price": 106200,
-      "best_net_price": 99976,
-      "best_option_name": "12M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 12M NC EMI",
-      "extra_nc_saving": 6224,
-      "saving": 40023,
-      "saving_pct": 28.6,
+      "best_net_price": 106200,
+      "best_option_name": "Full CC Swipe",
+      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+      "extra_nc_saving": 0,
+      "saving": 33799,
+      "saving_pct": 24.1,
       "save_pct": 2.0,
       "coupon_amt": 10000,
       "coupon_name": "Points Exchange \u20b910,000 OFF Coupon",
@@ -293,7 +275,7 @@
       "has_gifts": true,
       "gifts_in_stock": true,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b910,000 OFF Coupon` (-\u20b910,000) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.0% points apply karo (-\u20b92,800 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO Find X10 Hasselblad Teleconverter Kit Compatible with Find  X10 + OPPO Enco X4 Aurora Violet)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b9106,200`* (-\u20b920,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b9106,179`* (-\u20b916,799 Bank + -\u20b94,221 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b9103,377`* (-\u20b916,799 Bank + -\u20b97,023 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b9103,097`* (-\u20b913,999 Bank + -\u20b910,103 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b999,976`* (-\u20b913,999 Bank + -\u20b913,224 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b9100,608`* (-\u20b96,999 Bank + -\u20b919,592 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option G (24M No-Cost EMI):* *`\u20b9101,073`* (-\u20b926,126 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Points Page](https://www.oppo.com/in/store/events/diwalipointsforcoupons0923) se `Points Exchange \u20b910,000 OFF Coupon` (-\u20b910,000) collect karo\n2\ufe0f\u20e3 *Points Benefit:* Cart me 2.0% points apply karo (-\u20b92,800 ki bachat)\n3\ufe0f\u20e3 *Double Free Gift Benefit:* Store promotion + Live coupon se *2x Free Gifts* book hongi (\ud83c\udf81 OPPO Find X10 Hasselblad Teleconverter Kit Compatible with Find  X10 + OPPO Enco X4 Aurora Violet)!\n4\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b9106,200`* (-\u20b920,999 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b9110,400`* (-\u20b916,799 Bank)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b9110,400`* (-\u20b916,799 Bank)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b9113,200`* (-\u20b913,999 Bank)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b9113,200`* (-\u20b913,999 Bank)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b9120,200`* (-\u20b96,999 Bank)",
       "product_url": "https://www.oppo.com/in/product/find-x10.P.P1110185",
       "emi_options": [
         {
@@ -309,55 +291,46 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 106179,
+          "net_price": 110400,
           "bank_off": 16799,
-          "nc_off": 4221,
-          "total_off": 21020
+          "nc_off": 0,
+          "total_off": 16799
         },
         {
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 103377,
+          "net_price": 110400,
           "bank_off": 16799,
-          "nc_off": 7023,
-          "total_off": 23822
+          "nc_off": 0,
+          "total_off": 16799
         },
         {
           "name": "9M No-Cost EMI",
           "tenure": 9,
           "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 103097,
+          "net_price": 113200,
           "bank_off": 13999,
-          "nc_off": 10103,
-          "total_off": 24102
+          "nc_off": 0,
+          "total_off": 13999
         },
         {
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 99976,
+          "net_price": 113200,
           "bank_off": 13999,
-          "nc_off": 13224,
-          "total_off": 27223
+          "nc_off": 0,
+          "total_off": 13999
         },
         {
           "name": "18M No-Cost EMI",
           "tenure": 18,
           "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 100608,
+          "net_price": 120200,
           "bank_off": 6999,
-          "nc_off": 19592,
-          "total_off": 26591
-        },
-        {
-          "name": "24M No-Cost EMI",
-          "tenure": 24,
-          "tenure_badge": "\u26a1 24M NC EMI",
-          "net_price": 101073,
-          "bank_off": 0,
-          "nc_off": 26126,
-          "total_off": 26126
+          "nc_off": 0,
+          "total_off": 6999
         }
       ]
     },
@@ -539,94 +512,6 @@
     },
     {
       "model": "OPPO Reno16 5G",
-      "variant": "12+256GB",
-      "series": "Reno Series",
-      "mrp": 79999,
-      "final_price": 59449,
-      "best_net_price": 55743,
-      "best_option_name": "12M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 12M NC EMI",
-      "extra_nc_saving": 3706,
-      "saving": 24256,
-      "saving_pct": 30.3,
-      "save_pct": 5.0,
-      "coupon_amt": 5000,
-      "coupon_name": "Livestream Coupon (Reno Series up to \u20b95000 off)",
-      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1229",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 0,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1229) se free me `Livestream Coupon (Reno Series up to \u20b95000 off)` (-\u20b95,000) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 5.0% points apply karo (-\u20b94,000 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b959,449`* (-\u20b911,550 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b959,347`* (-\u20b99,240 Bank + -\u20b92,412 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b957,746`* (-\u20b99,240 Bank + -\u20b94,013 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b957,526`* (-\u20b97,700 Bank + -\u20b95,773 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b955,743`* (-\u20b97,700 Bank + -\u20b97,556 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b955,954`* (-\u20b93,850 Bank + -\u20b911,195 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option G (24M No-Cost EMI):* *`\u20b956,070`* (-\u20b914,929 NC EMI Discount)",
-      "product_url": "https://www.oppo.com/in/product/reno16-5g.P.P1110156",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 59449,
-          "bank_off": 11550,
-          "nc_off": 0,
-          "total_off": 11550
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 59347,
-          "bank_off": 9240,
-          "nc_off": 2412,
-          "total_off": 11652
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 57746,
-          "bank_off": 9240,
-          "nc_off": 4013,
-          "total_off": 13253
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 57526,
-          "bank_off": 7700,
-          "nc_off": 5773,
-          "total_off": 13473
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 55743,
-          "bank_off": 7700,
-          "nc_off": 7556,
-          "total_off": 15256
-        },
-        {
-          "name": "18M No-Cost EMI",
-          "tenure": 18,
-          "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 55954,
-          "bank_off": 3850,
-          "nc_off": 11195,
-          "total_off": 15045
-        },
-        {
-          "name": "24M No-Cost EMI",
-          "tenure": 24,
-          "tenure_badge": "\u26a1 24M NC EMI",
-          "net_price": 56070,
-          "bank_off": 0,
-          "nc_off": 14929,
-          "total_off": 14929
-        }
-      ]
-    },
-    {
-      "model": "OPPO Reno16 5G",
       "variant": "8+256GB",
       "series": "Reno Series",
       "mrp": 72999,
@@ -714,18 +599,18 @@
       ]
     },
     {
-      "model": "OPPO Reno16c 5G",
+      "model": "OPPO Reno16 5G",
       "variant": "12+256GB",
       "series": "Reno Series",
-      "mrp": 62999,
-      "final_price": 47919,
-      "best_net_price": 39103,
-      "best_option_name": "18M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 18M NC EMI",
-      "extra_nc_saving": 8816,
-      "saving": 23896,
-      "saving_pct": 37.9,
-      "save_pct": 6.0,
+      "mrp": 79999,
+      "final_price": 70999,
+      "best_net_price": 56070,
+      "best_option_name": "24M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 24M NC EMI",
+      "extra_nc_saving": 14929,
+      "saving": 23929,
+      "saving_pct": 29.9,
+      "save_pct": 5.0,
       "coupon_amt": 5000,
       "coupon_name": "Livestream Coupon (Reno Series up to \u20b95000 off)",
       "coupon_url": "https://www.oppo.com/in/store/events/livestream_1229",
@@ -733,62 +618,62 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 0,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1229) se free me `Livestream Coupon (Reno Series up to \u20b95000 off)` (-\u20b95,000) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 6.0% points apply karo (-\u20b93,780 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b947,919`* (-\u20b96,300 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b946,020`* (-\u20b96,300 Bank + -\u20b91,899 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b944,759`* (-\u20b96,300 Bank + -\u20b93,160 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b943,373`* (-\u20b96,300 Bank + -\u20b94,546 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b941,968`* (-\u20b96,300 Bank + -\u20b95,951 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b939,103`* (-\u20b96,300 Bank + -\u20b98,816 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/reno16c-5g.P.P1110157",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1229) se free me `Livestream Coupon (Reno Series up to \u20b95000 off)` (-\u20b95,000) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 5.0% points apply karo (-\u20b94,000 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b968,587`* (-\u20b92,412 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option B (6M No-Cost EMI):* *`\u20b966,986`* (-\u20b94,013 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (9M No-Cost EMI):* *`\u20b965,226`* (-\u20b95,773 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (12M No-Cost EMI):* *`\u20b963,443`* (-\u20b97,556 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (18M No-Cost EMI):* *`\u20b959,804`* (-\u20b911,195 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (24M No-Cost EMI):* *`\u20b956,070`* (-\u20b914,929 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/reno16-5g.P.P1110156",
       "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 47919,
-          "bank_off": 6300,
-          "nc_off": 0,
-          "total_off": 6300
-        },
         {
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 46020,
-          "bank_off": 6300,
-          "nc_off": 1899,
-          "total_off": 8199
+          "net_price": 68587,
+          "bank_off": 0,
+          "nc_off": 2412,
+          "total_off": 2412
         },
         {
           "name": "6M No-Cost EMI",
           "tenure": 6,
           "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 44759,
-          "bank_off": 6300,
-          "nc_off": 3160,
-          "total_off": 9460
+          "net_price": 66986,
+          "bank_off": 0,
+          "nc_off": 4013,
+          "total_off": 4013
         },
         {
           "name": "9M No-Cost EMI",
           "tenure": 9,
           "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 43373,
-          "bank_off": 6300,
-          "nc_off": 4546,
-          "total_off": 10846
+          "net_price": 65226,
+          "bank_off": 0,
+          "nc_off": 5773,
+          "total_off": 5773
         },
         {
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 41968,
-          "bank_off": 6300,
-          "nc_off": 5951,
-          "total_off": 12251
+          "net_price": 63443,
+          "bank_off": 0,
+          "nc_off": 7556,
+          "total_off": 7556
         },
         {
           "name": "18M No-Cost EMI",
           "tenure": 18,
           "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 39103,
-          "bank_off": 6300,
-          "nc_off": 8816,
-          "total_off": 15116
+          "net_price": 59804,
+          "bank_off": 0,
+          "nc_off": 11195,
+          "total_off": 11195
+        },
+        {
+          "name": "24M No-Cost EMI",
+          "tenure": 24,
+          "tenure_badge": "\u26a1 24M NC EMI",
+          "net_price": 56070,
+          "bank_off": 0,
+          "nc_off": 14929,
+          "total_off": 14929
         }
       ]
     },
@@ -961,6 +846,76 @@
     },
     {
       "model": "OPPO Reno16c 5G",
+      "variant": "12+256GB",
+      "series": "Reno Series",
+      "mrp": 62999,
+      "final_price": 54219,
+      "best_net_price": 45403,
+      "best_option_name": "18M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 18M NC EMI",
+      "extra_nc_saving": 8816,
+      "saving": 17596,
+      "saving_pct": 27.9,
+      "save_pct": 6.0,
+      "coupon_amt": 5000,
+      "coupon_name": "Livestream Coupon (Reno Series up to \u20b95000 off)",
+      "coupon_url": "https://www.oppo.com/in/store/events/livestream_1229",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 0,
+      "recipe": "1\ufe0f\u20e3 *Coupon:* [Livestream Page](https://www.oppo.com/in/store/events/livestream_1229) se free me `Livestream Coupon (Reno Series up to \u20b95000 off)` (-\u20b95,000) claim karo (0 Points)\n2\ufe0f\u20e3 *Points Benefit:* Cart me 6.0% points apply karo (-\u20b93,780 ki bachat)\n3\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b952,320`* (-\u20b91,899 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option B (6M No-Cost EMI):* *`\u20b951,059`* (-\u20b93,160 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (9M No-Cost EMI):* *`\u20b949,673`* (-\u20b94,546 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (12M No-Cost EMI):* *`\u20b948,268`* (-\u20b95,951 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (18M No-Cost EMI):* *`\u20b945,403`* (-\u20b98,816 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/reno16c-5g.P.P1110157",
+      "emi_options": [
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 52320,
+          "bank_off": 0,
+          "nc_off": 1899,
+          "total_off": 1899
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 51059,
+          "bank_off": 0,
+          "nc_off": 3160,
+          "total_off": 3160
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 49673,
+          "bank_off": 0,
+          "nc_off": 4546,
+          "total_off": 4546
+        },
+        {
+          "name": "12M No-Cost EMI",
+          "tenure": 12,
+          "tenure_badge": "\u26a1 12M NC EMI",
+          "net_price": 48268,
+          "bank_off": 0,
+          "nc_off": 5951,
+          "total_off": 5951
+        },
+        {
+          "name": "18M No-Cost EMI",
+          "tenure": 18,
+          "tenure_badge": "\u26a1 18M NC EMI",
+          "net_price": 45403,
+          "bank_off": 0,
+          "nc_off": 8816,
+          "total_off": 8816
+        }
+      ]
+    },
+    {
+      "model": "OPPO Reno16c 5G",
       "variant": "8+128GB",
       "series": "Reno Series",
       "mrp": 52999,
@@ -1044,12 +999,12 @@
       "series": "F Series",
       "mrp": 54999,
       "final_price": 44458,
-      "best_net_price": 41805,
-      "best_option_name": "12M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 12M NC EMI",
-      "extra_nc_saving": 2653,
-      "saving": 13194,
-      "saving_pct": 24.0,
+      "best_net_price": 43031,
+      "best_option_name": "9M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 9M NC EMI",
+      "extra_nc_saving": 1427,
+      "saving": 11968,
+      "saving_pct": 21.8,
       "save_pct": 0.0,
       "coupon_amt": 2500,
       "coupon_name": "HeyTap \u20b92,500 OFF Coupon",
@@ -1058,7 +1013,7 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b944,458`* (-\u20b98,041 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b945,342`* (-\u20b95,499 Bank + -\u20b91,658 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b944,241`* (-\u20b95,499 Bank + -\u20b92,759 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b943,031`* (-\u20b95,499 Bank + -\u20b93,969 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b941,805`* (-\u20b95,499 Bank + -\u20b95,195 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b944,802`* (-\u20b97,697 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b944,458`* (-\u20b98,041 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b945,342`* (-\u20b95,499 Bank + -\u20b91,658 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b944,241`* (-\u20b95,499 Bank + -\u20b92,759 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b943,031`* (-\u20b95,499 Bank + -\u20b93,969 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b947,000`* (-\u20b95,499 Bank)",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
@@ -1101,19 +1056,10 @@
           "name": "12M No-Cost EMI",
           "tenure": 12,
           "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 41805,
+          "net_price": 47000,
           "bank_off": 5499,
-          "nc_off": 5195,
-          "total_off": 10694
-        },
-        {
-          "name": "18M No-Cost EMI",
-          "tenure": 18,
-          "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 44802,
-          "bank_off": 0,
-          "nc_off": 7697,
-          "total_off": 7697
+          "nc_off": 0,
+          "total_off": 5499
         }
       ]
     },
@@ -1137,7 +1083,7 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b940,204`* (-\u20b97,295 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b940,993`* (-\u20b94,999 Bank + -\u20b91,507 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b939,992`* (-\u20b94,999 Bank + -\u20b92,508 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b938,892`* (-\u20b94,999 Bank + -\u20b93,608 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b942,776`* (-\u20b94,723 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b940,502`* (-\u20b96,997 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b940,204`* (-\u20b97,295 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b940,993`* (-\u20b94,999 Bank + -\u20b91,507 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b939,992`* (-\u20b94,999 Bank + -\u20b92,508 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b938,892`* (-\u20b94,999 Bank + -\u20b93,608 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
@@ -1175,24 +1121,6 @@
           "bank_off": 4999,
           "nc_off": 3608,
           "total_off": 8607
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 42776,
-          "bank_off": 0,
-          "nc_off": 4723,
-          "total_off": 4723
-        },
-        {
-          "name": "18M No-Cost EMI",
-          "tenure": 18,
-          "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 40502,
-          "bank_off": 0,
-          "nc_off": 6997,
-          "total_off": 6997
         }
       ]
     },
@@ -1216,7 +1144,7 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b936,801`* (-\u20b96,698 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b937,513`* (-\u20b94,599 Bank + -\u20b91,387 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b936,592`* (-\u20b94,599 Bank + -\u20b92,308 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b935,581`* (-\u20b94,599 Bank + -\u20b93,319 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b939,154`* (-\u20b94,345 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option F (18M No-Cost EMI):* *`\u20b937,062`* (-\u20b96,437 NC EMI Discount)",
+      "recipe": "1\ufe0f\u20e3 *Coupon:* `HeyTap \u20b92,500 OFF Coupon` (-\u20b92,500) apply karo\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b936,801`* (-\u20b96,698 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b937,513`* (-\u20b94,599 Bank + -\u20b91,387 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b936,592`* (-\u20b94,599 Bank + -\u20b92,308 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b935,581`* (-\u20b94,599 Bank + -\u20b93,319 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/f35-pro-5g.P.P1110180",
       "emi_options": [
         {
@@ -1254,24 +1182,6 @@
           "bank_off": 4599,
           "nc_off": 3319,
           "total_off": 7918
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 39154,
-          "bank_off": 0,
-          "nc_off": 4345,
-          "total_off": 4345
-        },
-        {
-          "name": "18M No-Cost EMI",
-          "tenure": 18,
-          "tenure_badge": "\u26a1 18M NC EMI",
-          "net_price": 37062,
-          "bank_off": 0,
-          "nc_off": 6437,
-          "total_off": 6437
         }
       ]
     },
@@ -2087,92 +1997,6 @@
       ]
     },
     {
-      "model": "OPPO K14x 5G Icy Blue",
-      "variant": "6+128GB",
-      "series": "K Series",
-      "mrp": 24999,
-      "final_price": 22399,
-      "best_net_price": 22399,
-      "best_option_name": "Full CC Swipe",
-      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-      "extra_nc_saving": 0,
-      "saving": 2600,
-      "saving_pct": 10.4,
-      "save_pct": 2.4,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 2.4% points apply karo (-\u20b9600 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b922,399`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b922,399`* (-\u20b92,000 Bank)",
-      "product_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 22399,
-          "bank_off": 2000,
-          "nc_off": 0,
-          "total_off": 2000
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 22399,
-          "bank_off": 2000,
-          "nc_off": 0,
-          "total_off": 2000
-        }
-      ]
-    },
-    {
-      "model": "OPPO K14x 5G Icy Blue",
-      "variant": "4+128GB",
-      "series": "K Series",
-      "mrp": 21999,
-      "final_price": 19471,
-      "best_net_price": 19471,
-      "best_option_name": "Full CC Swipe",
-      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-      "extra_nc_saving": 0,
-      "saving": 2528,
-      "saving_pct": 11.5,
-      "save_pct": 2.4,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 2.4% points apply karo (-\u20b9528 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b919,471`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b919,471`* (-\u20b92,000 Bank)",
-      "product_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 19471,
-          "bank_off": 2000,
-          "nc_off": 0,
-          "total_off": 2000
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 19471,
-          "bank_off": 2000,
-          "nc_off": 0,
-          "total_off": 2000
-        }
-      ]
-    },
-    {
       "model": "OPPO K14 Lite Feather Purple",
       "variant": "4+64GB",
       "series": "K Series",
@@ -2338,6 +2162,92 @@
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
           "net_price": 25999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        }
+      ]
+    },
+    {
+      "model": "OPPO K14x 5G Icy Blue",
+      "variant": "4+128GB",
+      "series": "K Series",
+      "mrp": 21999,
+      "final_price": 19999,
+      "best_net_price": 19999,
+      "best_option_name": "Full CC Swipe",
+      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+      "extra_nc_saving": 0,
+      "saving": 2000,
+      "saving_pct": 9.1,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b919,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b919,999`* (-\u20b92,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 19999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 19999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        }
+      ]
+    },
+    {
+      "model": "OPPO K14x 5G Icy Blue",
+      "variant": "6+128GB",
+      "series": "K Series",
+      "mrp": 24999,
+      "final_price": 22999,
+      "best_net_price": 22999,
+      "best_option_name": "Full CC Swipe",
+      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+      "extra_nc_saving": 0,
+      "saving": 2000,
+      "saving_pct": 8.0,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b922,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b922,999`* (-\u20b92,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 22999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 22999,
           "bank_off": 2000,
           "nc_off": 0,
           "total_off": 2000
@@ -2514,14 +2424,14 @@
       "variant": "4+64GB",
       "series": "K Series",
       "mrp": 18999,
-      "final_price": 17524,
-      "best_net_price": 17524,
+      "final_price": 17999,
+      "best_net_price": 17999,
       "best_option_name": "Full CC Swipe",
       "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
       "extra_nc_saving": 0,
-      "saving": 1475,
-      "saving_pct": 7.8,
-      "save_pct": 2.5,
+      "saving": 1000,
+      "saving_pct": 5.3,
+      "save_pct": 0.0,
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
@@ -2529,14 +2439,14 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 2.5% points apply karo (-\u20b9475 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b917,524`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b917,524`* (-\u20b91,000 Bank)",
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b917,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b917,999`* (-\u20b91,000 Bank)",
       "product_url": "https://www.oppo.com/in/product/k14x-5g.P.P1110127",
       "emi_options": [
         {
           "name": "Full CC Swipe",
           "tenure": 0,
           "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 17524,
+          "net_price": 17999,
           "bank_off": 1000,
           "nc_off": 0,
           "total_off": 1000
@@ -2545,7 +2455,7 @@
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 17524,
+          "net_price": 17999,
           "bank_off": 1000,
           "nc_off": 0,
           "total_off": 1000
@@ -2689,7 +2599,7 @@
       ]
     }
   ],
-  "last_heartbeat": 1798671318.4430282,
+  "last_heartbeat": 1798686719.0151138,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 3,
@@ -2703,6 +2613,6 @@
       "Up to \u20b9600 OFF Coupon for Audio",
       "Up to\u20b96,625 OFF Coupon"
     ],
-    "last_updated": "31 Dec, 04:25 AM"
+    "last_updated": "31 Dec, 08:42 AM"
   }
 }
