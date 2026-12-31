@@ -1396,207 +1396,6 @@
       ]
     },
     {
-      "model": "OPPO A6 5G",
-      "variant": "6+256GB",
-      "series": "A Series",
-      "mrp": 36999,
-      "final_price": 31599,
-      "best_net_price": 29964,
-      "best_option_name": "6M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 1635,
-      "saving": 7035,
-      "saving_pct": 19.0,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,599`* (-\u20b95,400 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,484`* (-\u20b95,400 Bank + -\u20b91,115 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b929,964`* (-\u20b95,400 Bank + -\u20b91,635 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b931,599`* (-\u20b95,400 Bank)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b931,599`* (-\u20b95,400 Bank)",
-      "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 31599,
-          "bank_off": 5400,
-          "nc_off": 0,
-          "total_off": 5400
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 30484,
-          "bank_off": 5400,
-          "nc_off": 1115,
-          "total_off": 6515
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 29964,
-          "bank_off": 5400,
-          "nc_off": 1635,
-          "total_off": 7035
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 31599,
-          "bank_off": 5400,
-          "nc_off": 0,
-          "total_off": 5400
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 31599,
-          "bank_off": 5400,
-          "nc_off": 0,
-          "total_off": 5400
-        }
-      ]
-    },
-    {
-      "model": "OPPO A6 5G",
-      "variant": "6+128GB",
-      "series": "A Series",
-      "mrp": 31999,
-      "final_price": 27199,
-      "best_net_price": 25785,
-      "best_option_name": "6M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 1414,
-      "saving": 6214,
-      "saving_pct": 19.4,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b927,199`* (-\u20b94,800 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b926,234`* (-\u20b94,800 Bank + -\u20b9965 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b925,785`* (-\u20b94,800 Bank + -\u20b91,414 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b927,199`* (-\u20b94,800 Bank)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b927,199`* (-\u20b94,800 Bank)",
-      "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 27199,
-          "bank_off": 4800,
-          "nc_off": 0,
-          "total_off": 4800
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 26234,
-          "bank_off": 4800,
-          "nc_off": 965,
-          "total_off": 5765
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 25785,
-          "bank_off": 4800,
-          "nc_off": 1414,
-          "total_off": 6214
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 27199,
-          "bank_off": 4800,
-          "nc_off": 0,
-          "total_off": 4800
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 27199,
-          "bank_off": 4800,
-          "nc_off": 0,
-          "total_off": 4800
-        }
-      ]
-    },
-    {
-      "model": "OPPO K14 Plus 5G Star White",
-      "variant": "8+256GB",
-      "series": "K Series",
-      "mrp": 40999,
-      "final_price": 35999,
-      "best_net_price": 35040,
-      "best_option_name": "9M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 9M NC EMI",
-      "extra_nc_saving": 959,
-      "saving": 5959,
-      "saving_pct": 14.5,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,999`* (-\u20b95,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b936,763`* (-\u20b93,000 Bank + -\u20b91,236 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b935,942`* (-\u20b93,000 Bank + -\u20b92,057 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b935,040`* (-\u20b93,000 Bank + -\u20b92,959 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 35999,
-          "bank_off": 5000,
-          "nc_off": 0,
-          "total_off": 5000
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 36763,
-          "bank_off": 3000,
-          "nc_off": 1236,
-          "total_off": 4236
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 35942,
-          "bank_off": 3000,
-          "nc_off": 2057,
-          "total_off": 5057
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 35040,
-          "bank_off": 3000,
-          "nc_off": 2959,
-          "total_off": 5959
-        }
-      ]
-    },
-    {
       "model": "OPPO F35 5G",
       "variant": "6+128GB",
       "series": "F Series",
@@ -1667,137 +1466,6 @@
       ]
     },
     {
-      "model": "OPPO A6 5G",
-      "variant": "4+128GB",
-      "series": "A Series",
-      "mrp": 29999,
-      "final_price": 25499,
-      "best_net_price": 24173,
-      "best_option_name": "6M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 6M NC EMI",
-      "extra_nc_saving": 1326,
-      "saving": 5826,
-      "saving_pct": 19.4,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b925,499`* (-\u20b94,500 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b924,595`* (-\u20b94,500 Bank + -\u20b9904 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b924,173`* (-\u20b94,500 Bank + -\u20b91,326 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b925,499`* (-\u20b94,500 Bank)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b925,499`* (-\u20b94,500 Bank)",
-      "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 25499,
-          "bank_off": 4500,
-          "nc_off": 0,
-          "total_off": 4500
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 24595,
-          "bank_off": 4500,
-          "nc_off": 904,
-          "total_off": 5404
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 24173,
-          "bank_off": 4500,
-          "nc_off": 1326,
-          "total_off": 5826
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 25499,
-          "bank_off": 4500,
-          "nc_off": 0,
-          "total_off": 4500
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 25499,
-          "bank_off": 4500,
-          "nc_off": 0,
-          "total_off": 4500
-        }
-      ]
-    },
-    {
-      "model": "OPPO K14 Plus 5G Star White",
-      "variant": "8+128GB",
-      "series": "K Series",
-      "mrp": 36999,
-      "final_price": 31999,
-      "best_net_price": 31329,
-      "best_option_name": "9M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 9M NC EMI",
-      "extra_nc_saving": 670,
-      "saving": 5670,
-      "saving_pct": 15.3,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b931,999`* (-\u20b95,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b932,884`* (-\u20b93,000 Bank + -\u20b91,115 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b932,143`* (-\u20b93,000 Bank + -\u20b91,856 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b931,329`* (-\u20b93,000 Bank + -\u20b92,670 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 31999,
-          "bank_off": 5000,
-          "nc_off": 0,
-          "total_off": 5000
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 32884,
-          "bank_off": 3000,
-          "nc_off": 1115,
-          "total_off": 4115
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 32143,
-          "bank_off": 3000,
-          "nc_off": 1856,
-          "total_off": 4856
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 31329,
-          "bank_off": 3000,
-          "nc_off": 2670,
-          "total_off": 5670
-        }
-      ]
-    },
-    {
       "model": "OPPO F33 Pro 5G Misty Forest",
       "variant": "8+128GB",
       "series": "F Series",
@@ -1837,67 +1505,6 @@
           "bank_off": 0,
           "nc_off": 2007,
           "total_off": 2007
-        }
-      ]
-    },
-    {
-      "model": "OPPO K14 Plus 5G Star White",
-      "variant": "6+128GB",
-      "series": "K Series",
-      "mrp": 32999,
-      "final_price": 27999,
-      "best_net_price": 27999,
-      "best_option_name": "Full CC Swipe",
-      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-      "extra_nc_saving": 0,
-      "saving": 5000,
-      "saving_pct": 15.2,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b927,999`* (-\u20b95,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b929,004`* (-\u20b93,000 Bank + -\u20b9995 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,344`* (-\u20b93,000 Bank + -\u20b91,655 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b929,999`* (-\u20b93,000 Bank)",
-      "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 27999,
-          "bank_off": 5000,
-          "nc_off": 0,
-          "total_off": 5000
-        },
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 29004,
-          "bank_off": 3000,
-          "nc_off": 995,
-          "total_off": 3995
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 28344,
-          "bank_off": 3000,
-          "nc_off": 1655,
-          "total_off": 4655
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 29999,
-          "bank_off": 3000,
-          "nc_off": 0,
-          "total_off": 3000
         }
       ]
     },
@@ -1963,18 +1570,122 @@
       ]
     },
     {
+      "model": "OPPO K14 Plus 5G Star White",
+      "variant": "8+256GB",
+      "series": "K Series",
+      "mrp": 40999,
+      "final_price": 40999,
+      "best_net_price": 38040,
+      "best_option_name": "9M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 9M NC EMI",
+      "extra_nc_saving": 2959,
+      "saving": 2959,
+      "saving_pct": 7.2,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b939,763`* (-\u20b91,236 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option B (6M No-Cost EMI):* *`\u20b938,942`* (-\u20b92,057 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (9M No-Cost EMI):* *`\u20b938,040`* (-\u20b92,959 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
+      "emi_options": [
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 39763,
+          "bank_off": 0,
+          "nc_off": 1236,
+          "total_off": 1236
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 38942,
+          "bank_off": 0,
+          "nc_off": 2057,
+          "total_off": 2057
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 38040,
+          "bank_off": 0,
+          "nc_off": 2959,
+          "total_off": 2959
+        }
+      ]
+    },
+    {
+      "model": "OPPO K14 Plus 5G Star White",
+      "variant": "8+128GB",
+      "series": "K Series",
+      "mrp": 36999,
+      "final_price": 36999,
+      "best_net_price": 34329,
+      "best_option_name": "9M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 9M NC EMI",
+      "extra_nc_saving": 2670,
+      "saving": 2670,
+      "saving_pct": 7.2,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b935,884`* (-\u20b91,115 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option B (6M No-Cost EMI):* *`\u20b935,143`* (-\u20b91,856 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (9M No-Cost EMI):* *`\u20b934,329`* (-\u20b92,670 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
+      "emi_options": [
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 35884,
+          "bank_off": 0,
+          "nc_off": 1115,
+          "total_off": 1115
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 35143,
+          "bank_off": 0,
+          "nc_off": 1856,
+          "total_off": 1856
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 34329,
+          "bank_off": 0,
+          "nc_off": 2670,
+          "total_off": 2670
+        }
+      ]
+    },
+    {
       "model": "OPPO A6c 4G",
       "variant": "4+128GB",
       "series": "A Series",
       "mrp": 19999,
-      "final_price": 19599,
-      "best_net_price": 16996,
+      "final_price": 17573,
+      "best_net_price": 17396,
       "best_option_name": "3M No-Cost EMI",
       "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 2603,
-      "saving": 3003,
-      "saving_pct": 15.0,
-      "save_pct": 2.0,
+      "extra_nc_saving": 177,
+      "saving": 2603,
+      "saving_pct": 13.0,
+      "save_pct": 0.0,
       "coupon_amt": 0,
       "coupon_name": "None",
       "coupon_url": "https://www.oppo.com/in/product/a6c.P.P1110147",
@@ -1982,60 +1693,26 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Points Benefit:* Cart me 2.0% points apply karo (-\u20b9400 ki bachat)\n2\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b916,996`* (-\u20b92,000 Bank + -\u20b9603 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b917,573`* (-\u20b92,426 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b917,396`* (-\u20b92,000 Bank + -\u20b9603 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/a6c.P.P1110147",
-      "emi_options": [
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 16996,
-          "bank_off": 2000,
-          "nc_off": 603,
-          "total_off": 2603
-        }
-      ]
-    },
-    {
-      "model": "OPPO K14 Lite Feather Purple",
-      "variant": "4+64GB",
-      "series": "K Series",
-      "mrp": 16999,
-      "final_price": 14999,
-      "best_net_price": 14487,
-      "best_option_name": "3M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 512,
-      "saving": 2512,
-      "saving_pct": 14.8,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/k14-lite.P.P1110181",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b914,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b914,487`* (-\u20b92,000 Bank + -\u20b9512 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/k14-lite.P.P1110181",
       "emi_options": [
         {
           "name": "Full CC Swipe",
           "tenure": 0,
           "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 14999,
-          "bank_off": 2000,
+          "net_price": 17573,
+          "bank_off": 2426,
           "nc_off": 0,
-          "total_off": 2000
+          "total_off": 2426
         },
         {
           "name": "3M No-Cost EMI",
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 14487,
+          "net_price": 17396,
           "bank_off": 2000,
-          "nc_off": 512,
-          "total_off": 2512
+          "nc_off": 603,
+          "total_off": 2603
         }
       ]
     },
@@ -2044,11 +1721,11 @@
       "variant": "4+64GB",
       "series": "A Series",
       "mrp": 17999,
-      "final_price": 17999,
+      "final_price": 15809,
       "best_net_price": 15656,
       "best_option_name": "3M No-Cost EMI",
       "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 2343,
+      "extra_nc_saving": 153,
       "saving": 2343,
       "saving_pct": 13.0,
       "save_pct": 0.0,
@@ -2059,9 +1736,18 @@
       "has_gifts": false,
       "gifts_in_stock": false,
       "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b915,656`* (-\u20b91,800 Bank + -\u20b9543 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b915,809`* (-\u20b92,190 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b915,656`* (-\u20b91,800 Bank + -\u20b9543 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
       "product_url": "https://www.oppo.com/in/product/a6c.P.P1110147",
       "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 15809,
+          "bank_off": 2190,
+          "nc_off": 0,
+          "total_off": 2190
+        },
         {
           "name": "3M No-Cost EMI",
           "tenure": 3,
@@ -2070,6 +1756,58 @@
           "bank_off": 1800,
           "nc_off": 543,
           "total_off": 2343
+        }
+      ]
+    },
+    {
+      "model": "OPPO A6 5G",
+      "variant": "6+256GB",
+      "series": "A Series",
+      "mrp": 36999,
+      "final_price": 35999,
+      "best_net_price": 34884,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 1115,
+      "saving": 2115,
+      "saving_pct": 5.7,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b935,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b934,884`* (-\u20b91,000 Bank + -\u20b91,115 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b935,999`* (-\u20b91,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 35999,
+          "bank_off": 1000,
+          "nc_off": 0,
+          "total_off": 1000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 34884,
+          "bank_off": 1000,
+          "nc_off": 1115,
+          "total_off": 2115
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 35999,
+          "bank_off": 1000,
+          "nc_off": 0,
+          "total_off": 1000
         }
       ]
     },
@@ -2153,6 +1891,92 @@
           "tenure": 3,
           "tenure_badge": "\u26a1 3M NC EMI",
           "net_price": 25999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        }
+      ]
+    },
+    {
+      "model": "OPPO K14 5G Prism Violet",
+      "variant": "8+256GB",
+      "series": "K Series",
+      "mrp": 29999,
+      "final_price": 27999,
+      "best_net_price": 27999,
+      "best_option_name": "Full CC Swipe",
+      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+      "extra_nc_saving": 0,
+      "saving": 2000,
+      "saving_pct": 6.7,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/k14-5g.P.P1110128",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 0,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b927,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b927,999`* (-\u20b92,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/k14-5g.P.P1110128",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 27999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 27999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        }
+      ]
+    },
+    {
+      "model": "OPPO K14 Lite Feather Purple",
+      "variant": "4+64GB",
+      "series": "K Series",
+      "mrp": 16999,
+      "final_price": 14999,
+      "best_net_price": 14999,
+      "best_option_name": "Full CC Swipe",
+      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+      "extra_nc_saving": 0,
+      "saving": 2000,
+      "saving_pct": 11.8,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/k14-lite.P.P1110181",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b914,999`* (-\u20b92,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b914,999`* (-\u20b92,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/k14-lite.P.P1110181",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 14999,
+          "bank_off": 2000,
+          "nc_off": 0,
+          "total_off": 2000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 14999,
           "bank_off": 2000,
           "nc_off": 0,
           "total_off": 2000
@@ -2289,6 +2113,110 @@
       ]
     },
     {
+      "model": "OPPO A6 5G",
+      "variant": "6+128GB",
+      "series": "A Series",
+      "mrp": 31999,
+      "final_price": 30999,
+      "best_net_price": 30034,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 965,
+      "saving": 1965,
+      "saving_pct": 6.1,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b930,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b930,034`* (-\u20b91,000 Bank + -\u20b9965 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b930,999`* (-\u20b91,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 30999,
+          "bank_off": 1000,
+          "nc_off": 0,
+          "total_off": 1000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 30034,
+          "bank_off": 1000,
+          "nc_off": 965,
+          "total_off": 1965
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 30999,
+          "bank_off": 1000,
+          "nc_off": 0,
+          "total_off": 1000
+        }
+      ]
+    },
+    {
+      "model": "OPPO A6 5G",
+      "variant": "4+128GB",
+      "series": "A Series",
+      "mrp": 29999,
+      "final_price": 28999,
+      "best_net_price": 28095,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 904,
+      "saving": 1904,
+      "saving_pct": 6.3,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b928,999`* (-\u20b91,000 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b928,095`* (-\u20b91,000 Bank + -\u20b9904 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b928,999`* (-\u20b91,000 Bank)",
+      "product_url": "https://www.oppo.com/in/product/a6-5g.P.P1110124",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 28999,
+          "bank_off": 1000,
+          "nc_off": 0,
+          "total_off": 1000
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 28095,
+          "bank_off": 1000,
+          "nc_off": 904,
+          "total_off": 1904
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 28999,
+          "bank_off": 1000,
+          "nc_off": 0,
+          "total_off": 1000
+        }
+      ]
+    },
+    {
       "model": "OPPO A6s 5G",
       "variant": "6+128GB",
       "series": "A Series",
@@ -2346,6 +2274,49 @@
           "bank_off": 1000,
           "nc_off": 0,
           "total_off": 1000
+        }
+      ]
+    },
+    {
+      "model": "OPPO A6x 5G Ice Blue",
+      "variant": "6+128GB",
+      "series": "A Series",
+      "mrp": 26999,
+      "final_price": 25649,
+      "best_net_price": 25185,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 464,
+      "saving": 1814,
+      "saving_pct": 6.7,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b925,649`* (-\u20b91,350 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b925,185`* (-\u20b91,000 Bank + -\u20b9814 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 25649,
+          "bank_off": 1350,
+          "nc_off": 0,
+          "total_off": 1350
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 25185,
+          "bank_off": 1000,
+          "nc_off": 814,
+          "total_off": 1814
         }
       ]
     },
@@ -2411,6 +2382,135 @@
       ]
     },
     {
+      "model": "OPPO A6x 5G Ice Blue",
+      "variant": "4+128GB",
+      "series": "A Series",
+      "mrp": 23999,
+      "final_price": 22649,
+      "best_net_price": 22275,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 374,
+      "saving": 1724,
+      "saving_pct": 7.2,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b922,649`* (-\u20b91,350 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b922,275`* (-\u20b91,000 Bank + -\u20b9724 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 22649,
+          "bank_off": 1350,
+          "nc_off": 0,
+          "total_off": 1350
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 22275,
+          "bank_off": 1000,
+          "nc_off": 724,
+          "total_off": 1724
+        }
+      ]
+    },
+    {
+      "model": "OPPO K14 Plus 5G Star White",
+      "variant": "6+128GB",
+      "series": "K Series",
+      "mrp": 32999,
+      "final_price": 32999,
+      "best_net_price": 31344,
+      "best_option_name": "6M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 6M NC EMI",
+      "extra_nc_saving": 1655,
+      "saving": 1655,
+      "saving_pct": 5.0,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b932,004`* (-\u20b9995 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option B (6M No-Cost EMI):* *`\u20b931,344`* (-\u20b91,655 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/k14-plus-5g.P.P1110183",
+      "emi_options": [
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 32004,
+          "bank_off": 0,
+          "nc_off": 995,
+          "total_off": 995
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 31344,
+          "bank_off": 0,
+          "nc_off": 1655,
+          "total_off": 1655
+        }
+      ]
+    },
+    {
+      "model": "OPPO A6x 5G Ice Blue",
+      "variant": "4+64GB",
+      "series": "A Series",
+      "mrp": 19999,
+      "final_price": 18649,
+      "best_net_price": 18396,
+      "best_option_name": "3M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 3M NC EMI",
+      "extra_nc_saving": 253,
+      "saving": 1603,
+      "saving_pct": 8.0,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b918,649`* (-\u20b91,350 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b918,396`* (-\u20b91,000 Bank + -\u20b9603 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 18649,
+          "bank_off": 1350,
+          "nc_off": 0,
+          "total_off": 1350
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 18396,
+          "bank_off": 1000,
+          "nc_off": 603,
+          "total_off": 1603
+        }
+      ]
+    },
+    {
       "model": "OPPO K14x 5G Icy Blue",
       "variant": "4+64GB",
       "series": "K Series",
@@ -2452,158 +2552,16 @@
           "total_off": 1000
         }
       ]
-    },
-    {
-      "model": "OPPO A6x 5G Ice Blue",
-      "variant": "6+128GB",
-      "series": "A Series",
-      "mrp": 26999,
-      "final_price": 26999,
-      "best_net_price": 26185,
-      "best_option_name": "3M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 814,
-      "saving": 814,
-      "saving_pct": 3.0,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b926,185`* (-\u20b9814 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "emi_options": [
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 26185,
-          "bank_off": 0,
-          "nc_off": 814,
-          "total_off": 814
-        }
-      ]
-    },
-    {
-      "model": "OPPO A6x 5G Ice Blue",
-      "variant": "4+128GB",
-      "series": "A Series",
-      "mrp": 23999,
-      "final_price": 23999,
-      "best_net_price": 23275,
-      "best_option_name": "3M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 724,
-      "saving": 724,
-      "saving_pct": 3.0,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b923,275`* (-\u20b9724 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "emi_options": [
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 23275,
-          "bank_off": 0,
-          "nc_off": 724,
-          "total_off": 724
-        }
-      ]
-    },
-    {
-      "model": "OPPO A6x 5G Ice Blue",
-      "variant": "4+64GB",
-      "series": "A Series",
-      "mrp": 19999,
-      "final_price": 19999,
-      "best_net_price": 19396,
-      "best_option_name": "3M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 3M NC EMI",
-      "extra_nc_saving": 603,
-      "saving": 603,
-      "saving_pct": 3.0,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b919,396`* (-\u20b9603 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/a6x-5g.P.P1110110",
-      "emi_options": [
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 19396,
-          "bank_off": 0,
-          "nc_off": 603,
-          "total_off": 603
-        }
-      ]
-    },
-    {
-      "model": "OPPO K14 5G Prism Violet",
-      "variant": "8+256GB",
-      "series": "K Series",
-      "mrp": 29999,
-      "final_price": 29999,
-      "best_net_price": 29999,
-      "best_option_name": "Full CC Swipe",
-      "best_tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-      "extra_nc_saving": 0,
-      "saving": 0,
-      "saving_pct": 0.0,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/k14-5g.P.P1110128",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 0,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b929,999`* \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/k14-5g.P.P1110128",
-      "emi_options": [
-        {
-          "name": "Full CC Swipe",
-          "tenure": 0,
-          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
-          "net_price": 29999,
-          "bank_off": 0,
-          "nc_off": 0,
-          "total_off": 0
-        }
-      ]
     }
   ],
-  "last_heartbeat": 1798740953.9608412,
+  "last_heartbeat": 1798760376.4638317,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 3,
     "high_points_deals": 0,
     "coupons": [
-      "Reno Series up to \u20b95000 off",
-      "\u20b99500 OFF Coupon for OPPO Pad Mini",
-      "\u20b92000 OFF Coupon for Enco X4",
-      "Up to \u20b9200 OFF Coupon for Accessories",
-      "\u20b9600 OFF Coupon for Enco Air5",
-      "Up to \u20b9600 OFF Coupon for Audio",
-      "Up to\u20b96,625 OFF Coupon"
+      "Reno Series up to \u20b95000 off"
     ],
-    "last_updated": "31 Dec, 11:45 PM"
+    "last_updated": "01 Jan, 05:09 AM"
   }
 }
