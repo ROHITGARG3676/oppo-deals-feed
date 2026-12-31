@@ -1239,6 +1239,76 @@
     },
     {
       "model": "OPPO F35 5G",
+      "variant": "6+256GB",
+      "series": "F Series",
+      "mrp": 44999,
+      "final_price": 40500,
+      "best_net_price": 36250,
+      "best_option_name": "12M No-Cost EMI",
+      "best_tenure_badge": "\u26a1 12M NC EMI",
+      "extra_nc_saving": 4250,
+      "saving": 8749,
+      "saving_pct": 19.4,
+      "save_pct": 0.0,
+      "coupon_amt": 0,
+      "coupon_name": "None",
+      "coupon_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
+      "gifts": [],
+      "has_gifts": false,
+      "gifts_in_stock": false,
+      "phone_stock": 1,
+      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (Full CC Swipe):* *`\u20b940,500`* (-\u20b94,499 Bank)\n\u2794 \ud83d\udcb3 *Option B (3M No-Cost EMI):* *`\u20b939,143`* (-\u20b94,499 Bank + -\u20b91,357 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (6M No-Cost EMI):* *`\u20b938,243`* (-\u20b94,499 Bank + -\u20b92,257 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (9M No-Cost EMI):* *`\u20b937,253`* (-\u20b94,499 Bank + -\u20b93,247 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option E (12M No-Cost EMI):* *`\u20b936,250`* (-\u20b94,499 Bank + -\u20b94,250 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
+      "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
+      "emi_options": [
+        {
+          "name": "Full CC Swipe",
+          "tenure": 0,
+          "tenure_badge": "\ud83d\udcb3 Full CC Swipe",
+          "net_price": 40500,
+          "bank_off": 4499,
+          "nc_off": 0,
+          "total_off": 4499
+        },
+        {
+          "name": "3M No-Cost EMI",
+          "tenure": 3,
+          "tenure_badge": "\u26a1 3M NC EMI",
+          "net_price": 39143,
+          "bank_off": 4499,
+          "nc_off": 1357,
+          "total_off": 5856
+        },
+        {
+          "name": "6M No-Cost EMI",
+          "tenure": 6,
+          "tenure_badge": "\u26a1 6M NC EMI",
+          "net_price": 38243,
+          "bank_off": 4499,
+          "nc_off": 2257,
+          "total_off": 6756
+        },
+        {
+          "name": "9M No-Cost EMI",
+          "tenure": 9,
+          "tenure_badge": "\u26a1 9M NC EMI",
+          "net_price": 37253,
+          "bank_off": 4499,
+          "nc_off": 3247,
+          "total_off": 7746
+        },
+        {
+          "name": "12M No-Cost EMI",
+          "tenure": 12,
+          "tenure_badge": "\u26a1 12M NC EMI",
+          "net_price": 36250,
+          "bank_off": 4499,
+          "nc_off": 4250,
+          "total_off": 8749
+        }
+      ]
+    },
+    {
+      "model": "OPPO F35 5G",
       "variant": "8+128GB",
       "series": "F Series",
       "mrp": 42999,
@@ -1828,67 +1898,6 @@
           "bank_off": 3000,
           "nc_off": 0,
           "total_off": 3000
-        }
-      ]
-    },
-    {
-      "model": "OPPO F35 5G",
-      "variant": "6+256GB",
-      "series": "F Series",
-      "mrp": 44999,
-      "final_price": 44999,
-      "best_net_price": 40749,
-      "best_option_name": "12M No-Cost EMI",
-      "best_tenure_badge": "\u26a1 12M NC EMI",
-      "extra_nc_saving": 4250,
-      "saving": 4250,
-      "saving_pct": 9.4,
-      "save_pct": 0.0,
-      "coupon_amt": 0,
-      "coupon_name": "None",
-      "coupon_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
-      "gifts": [],
-      "has_gifts": false,
-      "gifts_in_stock": false,
-      "phone_stock": 1,
-      "recipe": "1\ufe0f\u20e3 *Payment & Bank Card Options:*\n\u2794 \ud83d\udcb3 *Option A (3M No-Cost EMI):* *`\u20b943,642`* (-\u20b91,357 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option B (6M No-Cost EMI):* *`\u20b942,742`* (-\u20b92,257 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option C (9M No-Cost EMI):* *`\u20b941,752`* (-\u20b93,247 NC EMI Discount)\n\u2794 \ud83d\udcb3 *Option D (12M No-Cost EMI):* *`\u20b940,749`* (-\u20b94,250 NC EMI Discount) \u2b50 SABSE SASTA (Lowest Net Rate) \ud83d\udd25",
-      "product_url": "https://www.oppo.com/in/product/f35-5g.P.P1110179",
-      "emi_options": [
-        {
-          "name": "3M No-Cost EMI",
-          "tenure": 3,
-          "tenure_badge": "\u26a1 3M NC EMI",
-          "net_price": 43642,
-          "bank_off": 0,
-          "nc_off": 1357,
-          "total_off": 1357
-        },
-        {
-          "name": "6M No-Cost EMI",
-          "tenure": 6,
-          "tenure_badge": "\u26a1 6M NC EMI",
-          "net_price": 42742,
-          "bank_off": 0,
-          "nc_off": 2257,
-          "total_off": 2257
-        },
-        {
-          "name": "9M No-Cost EMI",
-          "tenure": 9,
-          "tenure_badge": "\u26a1 9M NC EMI",
-          "net_price": 41752,
-          "bank_off": 0,
-          "nc_off": 3247,
-          "total_off": 3247
-        },
-        {
-          "name": "12M No-Cost EMI",
-          "tenure": 12,
-          "tenure_badge": "\u26a1 12M NC EMI",
-          "net_price": 40749,
-          "bank_off": 0,
-          "nc_off": 4250,
-          "total_off": 4250
         }
       ]
     },
@@ -2581,7 +2590,7 @@
       ]
     }
   ],
-  "last_heartbeat": 1798713923.7149181,
+  "last_heartbeat": 1798740953.9608412,
   "summary": {
     "total_deals": 42,
     "deals_with_gifts": 3,
@@ -2595,6 +2604,6 @@
       "Up to \u20b9600 OFF Coupon for Audio",
       "Up to\u20b96,625 OFF Coupon"
     ],
-    "last_updated": "31 Dec, 04:15 PM"
+    "last_updated": "31 Dec, 11:45 PM"
   }
 }
